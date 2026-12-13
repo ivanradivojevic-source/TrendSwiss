@@ -7,7 +7,7 @@ import { join } from 'node:path';
 
 import type { Locale } from '../data/products';
 import { products } from '../data/products';
-import { formatProductPriceLabel, productHasPrice } from '../src/lib/productPrice';
+import { formatProductPriceLabel, isShopVisible } from '../src/lib/productPrice';
 
 export type ProductSearchIndexEntry = {
   slug: string;
@@ -29,7 +29,7 @@ function norm(s: string): string {
 const OUT = join(__dirname, '../data/product-search-index.json');
 
 const index: ProductSearchIndexEntry[] = products
-  .filter(productHasPrice)
+  .filter(isShopVisible)
   .map((p) => ({
     slug: p.slug,
     articleNumber: p.articleNumber ?? null,

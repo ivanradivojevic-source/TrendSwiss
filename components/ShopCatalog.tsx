@@ -17,6 +17,11 @@ import {
   type Locale,
   type ShopListingItem,
 } from '@/src/lib/shopListing';
+import type { ProductBrand } from '@/data/products';
+
+type ShopBrandFilter = Extract<ProductBrand, 'leon' | 'divss' | 'on' | 'fingo'>;
+
+const SHOP_BRANDS: ShopBrandFilter[] = ['leon', 'divss', 'on', 'fingo'];
 
 type ShopCatalogProps = {
   locale: Locale;
@@ -30,7 +35,7 @@ export default function ShopCatalog({ locale }: ShopCatalogProps) {
 
   useEffect(() => {
     let cancelled = false;
-    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/shop-listing.json`, { cache: 'force-cache' })
+    fetch(`${process.env.NEXT_PUBLIC_BASE_PATH || ''}/shop-listing.json`, { cache: 'no-cache' })
       .then((r) => {
         if (!r.ok) throw new Error(`HTTP ${r.status}`);
         return r.json() as Promise<ShopListingItem[]>;
@@ -71,7 +76,8 @@ export default function ShopCatalog({ locale }: ShopCatalogProps) {
     return [] as CategoryId[];
   }, [cat, cats]);
 
-  const selectedBrand = brand === 'leon' || brand === 'milami' ? brand : null;
+  const selectedBrand =
+    brand && (SHOP_BRANDS as string[]).includes(brand) ? (brand as ShopBrandFilter) : null;
 
   const allExploreIds = exploreCategories.map((c) => c.id);
   const parseExplore = (value: string | undefined) => {
@@ -114,7 +120,7 @@ export default function ShopCatalog({ locale }: ShopCatalogProps) {
 
   const buildFilterQuery = (
     nextCats: CategoryId[],
-    nextBrand: 'leon' | 'milami' | null,
+    nextBrand: ShopBrandFilter | null,
     nextExplore: ExploreCategoryId[],
     nextUncategorized = false
   ) => {
@@ -129,7 +135,7 @@ export default function ShopCatalog({ locale }: ShopCatalogProps) {
 
   const buildHref = (
     nextCats: CategoryId[],
-    nextBrand: 'leon' | 'milami' | null,
+    nextBrand: ShopBrandFilter | null,
     nextExplore: ExploreCategoryId[],
     nextUncategorized = false
   ) => {
@@ -282,22 +288,24 @@ export default function ShopCatalog({ locale }: ShopCatalogProps) {
             >
               {t('allBrands')}
             </Link>
-            <Link
-              href={buildHref(selectedCats, 'leon', selectedExplore)}
-              className={`${compact ? 'flex min-h-11 items-center rounded-lg px-3 py-2' : 'flex min-h-12 items-center rounded-xl px-4 py-3'} ${
-                selectedBrand === 'leon' ? active : idle
-              }`}
-            >
-              Leon
-            </Link>
-            <Link
-              href={buildHref(selectedCats, 'milami', selectedExplore, showUncategorized)}
-              className={`${compact ? 'flex min-h-11 items-center rounded-lg px-3 py-2' : 'flex min-h-12 items-center rounded-xl px-4 py-3'} ${
-                selectedBrand === 'milami' ? active : idle
-              }`}
-            >
-              Milami
-            </Link>
+            {(
+              [
+                { id: 'leon', label: 'Leon' },
+                { id: 'divss', label: 'DIVSS' },
+                { id: 'on', label: 'ON' },
+                { id: 'fingo', label: 'FINGO' },
+              ] as const
+            ).map((b) => (
+              <Link
+                key={b.id}
+                href={buildHref(selectedCats, b.id, selectedExplore, showUncategorized)}
+                className={`${compact ? 'flex min-h-11 items-center rounded-lg px-3 py-2' : 'flex min-h-12 items-center rounded-xl px-4 py-3'} ${
+                  selectedBrand === b.id ? active : idle
+                }`}
+              >
+                {b.label}
+              </Link>
+            ))}
           </div>
         </div>
       </div>

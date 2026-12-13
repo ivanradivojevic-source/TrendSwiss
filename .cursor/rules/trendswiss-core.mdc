@@ -24,6 +24,7 @@ Default locale redirect: `/` → `/de`.
 ## Šta NE commitovati
 - `.env`, `.env.local`, `.next/`
 - `excel-out.json`, `*.log`, privremeni build artefakti
+- `catalog/*.pdf` osim ako korisnik eksplicitno traži commit
 
 ## Git
 - **Commit i push samo kad korisnik eksplicitno traži**
@@ -45,3 +46,4 @@ Default locale redirect: `/` → `/de`.
 | Shop UI | `app/[locale]/shop/`, `components/AddToCartForm.tsx` |
 | Search | `components/GlobalProductSearch.tsx`, `data/product-search-index.json` |
 | Excel cene | `src/lib/excelCatalogMatch.ts`, `Tabela Cene.xlsx` |
+| Print katalog | `scripts/generate-print-catalog.ts`, `catalog/` |

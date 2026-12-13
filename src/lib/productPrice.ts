@@ -20,6 +20,14 @@ export function productHasPrice(product: Product): boolean {
   return product.variants.some((v) => rawVariantPriceCHF(v) != null);
 }
 
+const CATALOG_SUPPLIER_BRANDS = new Set(['divss', 'on', 'fingo']);
+
+/** Shop listing / search: Excel Leon/Milami ili lokalni print-katalog brendovi (bez cene). */
+export function isShopVisible(product: Product): boolean {
+  if (product.brand && CATALOG_SUPPLIER_BRANDS.has(product.brand)) return true;
+  return productHasPrice(product);
+}
+
 export function productPriceRange(product: Product): { min: number; max: number } | null {
   if (HIDE_PRICES) return null;
   if (!isOnExcelPriceList(product)) return null;

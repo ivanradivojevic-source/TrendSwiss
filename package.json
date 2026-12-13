@@ -10,6 +10,9 @@
     "up": "npm run clean && npm run build && next start -p 3000",
     "build": "npx tsx scripts/generate-shop-listing.ts && next build",
     "generate:shop-listing": "npx tsx scripts/generate-shop-listing.ts",
+    "generate:catalog": "npx tsx scripts/generate-print-catalog.ts",
+    "generate:leon-special-catalog": "npx tsx scripts/generate-leon-special-catalog.ts",
+    "generate:fingo-catalog": "npx tsx scripts/generate-fingo-catalog.ts",
     "build:pages": "node scripts/build-github-pages.mjs",
     "start": "next start -p 3000",
     "lint": "next lint"

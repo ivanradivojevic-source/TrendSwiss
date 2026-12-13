@@ -1,7 +1,7 @@
 'use client';
 
 /**
- * Krila / swoosh iz loga Trend Swiss Shop – crveno sa zlatnim obrisom.
+ * Krila / swoosh iz loga Trend Swiss – crveno sa zlatnim obrisom.
  * variant="light" = belo/zlatno za crvena dugmad.
  */
 export default function WingsIcon({

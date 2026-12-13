@@ -68,9 +68,9 @@ export async function POST(req: Request) {
 
       if (email && resend) {
         const custResult = await resend.emails.send({
-          from: process.env.RESEND_FROM_EMAIL || 'Trend Swiss Shop <onboarding@resend.dev>',
+          from: process.env.RESEND_FROM_EMAIL || 'Trend Swiss <onboarding@resend.dev>',
           to: email,
-          subject: 'Zahlung erfolgreich – Trend Swiss Shop',
+          subject: 'Zahlung erfolgreich – Trend Swiss',
           html: `
             <h1>Vielen Dank für Ihre Bestellung!</h1>
             <p>Ihre Zahlung wurde erfolgreich abgeschlossen.</p>
@@ -84,9 +84,9 @@ export async function POST(req: Request) {
 
       if (adminEmail && resend) {
         const adminResult = await resend.emails.send({
-          from: process.env.RESEND_FROM_EMAIL || 'Trend Swiss Shop <onboarding@resend.dev>',
+          from: process.env.RESEND_FROM_EMAIL || 'Trend Swiss <onboarding@resend.dev>',
           to: adminEmail,
-          subject: `Neue Bestellung – ${totalCHF} CHF – Trend Swiss Shop`,
+          subject: `Neue Bestellung – ${totalCHF} CHF – Trend Swiss`,
           html: `
             <h1>Neue Bestellung</h1>
             <p><strong>Kunde:</strong> ${session.customer_details?.name || '–'}<br>

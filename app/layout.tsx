@@ -2,7 +2,7 @@ import type { Metadata, Viewport } from 'next';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: { default: 'Trend Swiss Shop | trendswiss.ch', template: '%s | trendswiss.ch' },
+  title: { default: 'Trend Swiss | trendswiss.ch', template: '%s | trendswiss.ch' },
   description: 'Online shop – Swiss quality and style. trendswiss.ch',
   metadataBase: new URL('https://trendswiss.ch'),
 };

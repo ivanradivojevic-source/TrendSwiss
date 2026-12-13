@@ -2,10 +2,32 @@ import { getTranslations, setRequestLocale } from 'next-intl/server';
 import Link from 'next/link';
 import Image from 'next/image';
 import { exploreCategories } from '@/data/explore-categories';
+import { products } from '@/data/products';
+import type { ProductBrand } from '@/data/products';
 import ShopFlyButton from '@/components/ShopFlyButton';
 import HomeGalleryCarousel from '@/components/HomeGalleryCarousel';
 import { getHomeGalleryImages } from '@/src/lib/homeGalleryImages';
 import type { HomeGalleryImage } from '@/src/lib/homeGalleryImages';
+
+/** Explicit homepage covers for supplier brand cards. */
+const HOME_BRAND_COVER: Partial<Record<ProductBrand, string>> = {
+  // ista slika kao kartica Clogs
+  leon: '/categories/klompe.png',
+  // Damenclogs Model 1
+  divss: '/suppliers/divss/003-2-003/e282f4764f5c.jpg',
+  // Vera (siva, 3 slike)
+  on: '/suppliers/on/002-2-003/ffd92619ab59.jpg',
+  // Junior Star – pink, girls + bears
+  fingo: '/suppliers/fingo/001-3-001/6eb2a0b7cc5c.jpg',
+};
+
+function brandCardImage(brand: ProductBrand): string | null {
+  const pinned = HOME_BRAND_COVER[brand];
+  if (pinned) return pinned;
+  const hit = products.find((p) => p.brand === brand && p.image);
+  if (hit?.image) return hit.image;
+  return null;
+}
 
 export default async function HomePage({
   params,
@@ -19,6 +41,17 @@ export default async function HomePage({
   const tShop = await getTranslations('shop');
   const loc = locale as 'de' | 'fr' | 'en' | 'it';
   const galleryImages: HomeGalleryImage[] = await getHomeGalleryImages();
+
+  const brandCards = (
+    [
+      { id: 'leon' as const, label: 'LEON', tagKey: 'brandLeonTag' as const },
+      { id: 'on' as const, label: 'ON', tagKey: 'brandOnTag' as const },
+      { id: 'fingo' as const, label: 'FINGO', tagKey: 'brandFingoTag' as const },
+      { id: 'divss' as const, label: 'DIVSS', tagKey: 'brandDivssTag' as const },
+    ] as const
+  )
+    .map((b) => ({ ...b, image: brandCardImage(b.id) }))
+    .filter((b) => b.image);
 
   return (
     <div className="overflow-x-hidden">
@@ -57,6 +90,46 @@ export default async function HomePage({
 
       {/* Tamno siva linija kao na vrhu */}
       <div className="h-1 w-full bg-[var(--header-dark)]" aria-hidden />
+
+      {/* Marken – kratki pregled proizvođača */}
+      {brandCards.length > 0 && (
+        <section id="brands" className="scroll-mt-20 bg-neutral-50 py-12 px-4 sm:py-16">
+          <div className="mx-auto max-w-7xl">
+            <h2 className="text-center text-3xl font-bold text-neutral-900 sm:text-5xl">
+              {t('brandsTitle')}
+            </h2>
+            <div className="mt-8 grid gap-6 sm:grid-cols-2 sm:gap-8">
+              {brandCards.map((b) => (
+                <Link
+                  key={b.id}
+                  href={b.id === 'on' ? `/${locale}/brands/on` : `/${locale}/shop?brand=${b.id}`}
+                  className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-neutral-200/80 transition hover:shadow-2xl hover:ring-red-200"
+                >
+                  <div className="relative aspect-[4/3] bg-neutral-100 sm:aspect-[5/4]">
+                    <Image
+                      src={b.image!}
+                      alt={b.label}
+                      fill
+                      className="object-cover transition duration-500 group-hover:scale-[1.03]"
+                      sizes="(max-width: 640px) 100vw, 50vw"
+                      unoptimized
+                    />
+                  </div>
+                  <div className="flex flex-1 flex-col border-t border-neutral-100 px-5 py-4 sm:px-6 sm:py-5">
+                    <h3 className="text-2xl font-extrabold tracking-tight text-neutral-900 sm:text-3xl">
+                      {b.label}
+                    </h3>
+                    <p className="mt-1 text-base text-neutral-600">{t(b.tagKey)}</p>
+                    <span className="mt-3 text-base font-semibold text-red-600 transition group-hover:text-red-700">
+                      {t('brandsView')} →
+                    </span>
+                  </div>
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Explore by category (Leon-like) */}
       <section className="border-t border-neutral-200 bg-white py-16 px-4">

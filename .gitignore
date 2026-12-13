@@ -33,6 +33,5 @@ yarn-error.log*
 # Vercel
 .vercel
 
-# TypeScript
-*.tsbuildinfo
-next-env.d.ts
+# Print catalog cache
+/catalog/_img/

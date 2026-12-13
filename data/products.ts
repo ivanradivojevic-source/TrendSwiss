@@ -8,13 +8,17 @@ import { applyLeonMenStandardSizesIfApplicable } from './leonMenSizeStandard';
 import { leonProducts } from './leon-products.generated';
 import { milamiProducts } from './milami-products.generated';
 import leonSlugRedirects from './leon-slug-redirects.json';
-import { productHasPrice } from '@/src/lib/productPrice';
+import { isShopVisible } from '@/src/lib/productPrice';
+import { divssProducts } from './divss-products.generated';
+import { onProducts } from './on-products.generated';
+import { fingoProducts } from './fingo-products.generated';
 
 export type ProductId = string;
 export type SizeId = string;
 export type ColorId = string;
 export type Locale = 'de' | 'fr' | 'en' | 'it';
 export type LocalizedString = Record<Locale, string>;
+export type ProductBrand = 'leon' | 'milami' | 'divss' | 'on' | 'fingo' | 'other';
 
 export interface ProductSpecificationRow {
   label: LocalizedString;
@@ -34,7 +38,7 @@ export interface Product {
   id: ProductId;
   slug: string;
   category: CategoryId; // 'women' | 'men' | 'children'
-  brand?: 'leon' | 'milami' | 'other';
+  brand?: ProductBrand;
   /** LEON / Excel broj artikla (npr. 6016, 4710M, PU100M) — isti za sve boje modela. */
   articleNumber?: string;
   /** Boja linije (npr. „Crna“) — kao na leon.rs uz SKU. */
@@ -146,6 +150,9 @@ const productsRaw: Product[] = [
   ...(leonProducts as unknown as Product[]),
   ...harborMensSandalProducts,
   ...(milamiProducts as unknown as Product[]),
+  ...(divssProducts as unknown as Product[]),
+  ...(onProducts as unknown as Product[]),
+  ...(fingoProducts as unknown as Product[]),
 ];
 
 export function isCatalogVisible(p: Product): boolean {
@@ -158,7 +165,7 @@ export function isCatalogVisible(p: Product): boolean {
 
 export const products: Product[] = productsRaw
   .map(applyLeonMenStandardSizesIfApplicable)
-  .filter((p) => p.category !== 'children' || productHasPrice(p))
+  .filter((p) => p.category !== 'children' || isShopVisible(p))
   .filter(isCatalogVisible);
 
 const slugRedirectMap = leonSlugRedirects as Record<string, string>;

@@ -5,13 +5,14 @@ import type { Locale, LocalizedString } from '@/data/products';
 import { getExploreCategoriesForProduct, isUncategorizedProduct } from '@/src/lib/exploreClassifier';
 import { formatArticleLine } from '@/src/lib/productArticle';
 import { HIDE_PRICES } from '@/src/lib/catalogMode';
-import { productHasPrice, productPriceRange } from '@/src/lib/productPrice';
+import { isShopVisible, productPriceRange } from '@/src/lib/productPrice';
+import type { ProductBrand } from '@/data/products';
 
 export type ShopListingItem = {
   id: string;
   slug: string;
   category: CategoryId;
-  brand?: 'leon' | 'milami' | 'other';
+  brand?: ProductBrand;
   image: string;
   name: LocalizedString;
   articleLine: string | null;
@@ -26,7 +27,7 @@ let cached: ShopListingItem[] | null = null;
 /** Slim catalog for shop grid — built once per server process / build. */
 export function getShopListing(): ShopListingItem[] {
   if (cached) return cached;
-  cached = products.filter(productHasPrice).map((p) => {
+  cached = products.filter(isShopVisible).map((p) => {
     const range = productPriceRange(p);
     return {
       id: p.id,

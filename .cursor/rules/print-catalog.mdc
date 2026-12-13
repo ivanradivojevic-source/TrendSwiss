@@ -1,0 +1,70 @@
+---
+description: Print PDF katalog — kad Ivan kaže „generiši katalog“, „novi katalog“, print catalog, Word/PDF katalog
+alwaysApply: false
+---
+
+# Print katalog (PDF)
+
+Kad korisnik kaže **generiši novi katalog** (ili slično): **odmah** pokreni generator. Ne pitaj za jezik, cene, format. Ne commituj PDF osim ako eksplicitno traži.
+
+```powershell
+cd "d:\Cursor_AI\Sima saj trend swiss"; npx tsx scripts/generate-print-catalog.ts
+```
+
+Izlaz (overwrite):
+- `catalog/TrendSwiss-Produktkatalog-YYYY.pdf` — šalje se klijentima
+- `catalog/TrendSwiss-Produktkatalog-YYYY.html` — rezervna kopija
+
+Skripta: `scripts/generate-print-catalog.ts` (`npm run generate:catalog`).
+
+## LEON specijalni mini-katalog
+Kad Ivan pošalje LEON flajere (dečije / zimska / kućne) ili kaže „specijalni leon katalog“:
+1. Izvori u `catalog/` ili `catalog/leon-source/` (PDF/PNG)
+2. Scrape: `python catalog/leon-source/scrape.py` (URL lista u skripti)
+3. PDF: `npx tsx scripts/generate-leon-special-catalog.ts`
+4. Izlaz: `catalog/TrendSwiss-LEON-Spezialkatalog-YYYY.pdf`
+Poglavlja: Kinderschuhe/Patofne → Winterkollektion → Hausschuhe. Bez cena. TrendSwiss header/logo.
+
+## Šta katalog jeste
+- Isti asortiman kao shop: `products.filter(productHasPrice)` (ne prikazuj cene).
+- Jezik: **nemački (`de`)**.
+- Kontakt: TrendSwiss GmbH, Bodenackerstrasse 50, 5200 Brugg, +41 77 231 41 29, info@trendswiss.ch, www.trendswiss.ch.
+- Napomena na naslovnoj: predkatalog, cene i kupovina dolaze.
+
+## Poglavlja (kao filteri na sajtu)
+Redosled: **Neu** → Medizinische Clogs → Clogs → Sandalen → Hausschuhe → Hausschuhe (Zuhause) → Weitere Modelle.
+- Proizvod ide **jednom** u primarni tip (ne duplirati osim Neu kao highlight).
+- Unutar poglavlja: **Frauen / Männer / Kinder**, pa Leon/Milami, pa ime.
+- Modeli grupisani po `modelGroupId` / `articleNumber` (boje = jedan unos).
+
+## Layout (obavezno)
+- **Prvo tekst**, pa slike (nikad slika na vrhu strane pre naziva).
+- Naslov modela: deo imena **pre** `–` (npr. `Andora`), ne boja.
+- Art.-Nr. samo šifra (npr. `6000`), ne engleski `Pink patent`.
+- Opis, specifikacije, Grössen, Farben, **zatim** galerija.
+- **Svaki model = nova strana** (`page-break-before` na `.card`).
+- Slike svih boja **iste veličine** (~48 mm), ne thumbnaili.
+- Potpis boje: sufiks nemačkog imena posle `–` (`Rosa Lack`), **nikad** `product.colors[0]` (to je skoro uvek Schwarz).
+- `Farben:` lista jedinstvenih captiona iz grupe.
+
+## Encoding
+- U `leon-products.generated.ts` neki DE stringovi imaju `U+FFFD` (upitnici).
+- Koristi `pickText` / `repairBrokenUtf8`: popravi `enthält`, `natürlichem`, `Lauffläche`, `Möglichkeit`; ako DE i dalje pokvaren → EN.
+- HTML UTF-8 + Playwright `setContent` (ne `file://` bez BOM).
+- PDF: `outline: true`, `tagged: true` (bookmarks = Inhalt + poglavlja + Frauen/Männer/Kinder).
+- Logo na naslovnoj: `logo-icon.png` **flatten na belu** (krst na torbi je rupa u PNG-u — bez toga JPEG ga crni). Iza loga bela podloga.
+
+## ON VEGAN LINE katalog
+Skripta: `npx tsx scripts/generate-on-catalog.ts` → `catalog/TrendSwiss-ON-VEGAN-LINE-YYYY.pdf`.
+
+**Layout pravilo (obavezno):** dominirajuća (hero) slika + **prvi red** malih slika uvek na istoj strani — male nikad ne počinju na novoj strani ostavljajući hero same. Kasniji redovi smeju da pređu na sledeću stranu.
+
+## DIVSS katalog
+Skripta: `npx tsx scripts/generate-divss-catalog.ts` → `catalog/TrendSwiss-DIVSS-Kollektion-YYYY.pdf`.
+Izvor: `catalog/DIVSS/`. Šifre `003-…`. Layout kao ON (hero + prvi red zajedno).
+
+## Šta NE raditi
+- Ne ubacivati cene / CHF / checkout.
+- Ne `build:pages` i ne push `docs/` zbog kataloga.
+- Ne commitovati `catalog/*.pdf` (veliki fajl) osim na zahtev.
+- Ne menjati shop UI zbog print kataloga.

@@ -132,7 +132,69 @@ function finalizeExploreTags(p: Product, tags: ExploreCategoryId[]): ExploreCate
  * Best-effort classifier for "Istraži po kategoriji".
  * We compute tags dynamically so we don't have to edit every product by hand.
  */
+/** Dečije sandale iz print kataloga (Luna, Junior Star, Junior Star model 3). */
+const SUPPLIER_CHILDREN_SANDAL_SLUGS = new Set([
+  'on-002-3-001',
+  'fingo-001-3-001',
+  'fingo-001-3-002',
+]);
+
+/** Kućne papuče iz print kataloga (Vera ON, DIVSS Unisex swiss flag). */
+const SUPPLIER_HOUSE_SLIPPER_SLUGS = new Set([
+  'on-002-2-003',
+  'divss-003-4-001',
+  'divss-003-4-002',
+  'divss-003-3-001',
+]);
+
+/** Samo kućne papuče — ne prikazuju se u filteru Slippers. */
+const SUPPLIER_HOUSE_ONLY_SLUGS = new Set([
+  'divss-003-1-001',
+  'divss-003-1-002',
+  'divss-003-4-001', // Unisex red
+  'divss-003-4-002', // Unisex grey-red
+  'on-002-3-002', // Nori
+  'on-002-2-002', // Mila
+  'on-002-2-003', // Vera
+  'on-002-2-004', // Nova
+  'on-002-1-001', // Oskar
+]);
+
+/** Obične papuče (ne kućne) uprkos "Hausschuhe" u nazivu. */
+const SUPPLIER_PLAIN_SLIPPER_SLUGS = new Set(['divss-003-2-005']);
+
+/** Print-katalog brendovi (DIVSS / ON / FINGO) — tag iz naziva / šifre. */
+function exploreTagsForSupplierCatalog(p: Product): ExploreCategoryId[] | null {
+  if (p.brand !== 'divss' && p.brand !== 'on' && p.brand !== 'fingo') return null;
+  if (SUPPLIER_CHILDREN_SANDAL_SLUGS.has(p.slug)) return ['sandale'];
+  if (SUPPLIER_HOUSE_ONLY_SLUGS.has(p.slug)) return ['sobne-papuce'];
+  if (SUPPLIER_HOUSE_SLIPPER_SLUGS.has(p.slug)) return ['papuce', 'sobne-papuce'];
+  const hay = `${p.slug} ${p.name.de} ${p.name.en} ${p.articleNumber ?? ''}`.toLowerCase();
+  if (/(sandal|sandale)/.test(hay)) return ['sandale'];
+  if (/(klomp|clog|pixi|aurora)/.test(hay)) return ['klompe'];
+  if (
+    !SUPPLIER_PLAIN_SLIPPER_SLUGS.has(p.slug) &&
+    /(hausschuh|sobn|indoor|house\s*slipper)/.test(hay)
+  ) {
+    return ['papuce', 'sobne-papuce'];
+  }
+  return ['papuce'];
+}
+
 export function getExploreCategoriesForProduct(p: Product): ExploreCategoryId[] {
+  const tags = baseExploreCategories(p);
+  // Early returns below (papuče po šifri) ne bi smeli da izgube oznaku kućnih papuča iz Leon taga.
+  const leonTags = (leonExploreTagsByProductId as Record<string, ExploreCategoryId[] | undefined>)[p.id];
+  if (leonTags?.includes('sobne-papuce') && !tags.includes('sobne-papuce')) {
+    return [...tags, 'sobne-papuce'];
+  }
+  return tags;
+}
+
+function baseExploreCategories(p: Product): ExploreCategoryId[] {
+  const supplierTags = exploreTagsForSupplierCatalog(p);
+  if (supplierTags) return supplierTags;
+
   if (p.articleNumber != null && WOMEN_SLIPPER_ARTICLES.has(p.articleNumber)) {
     return ['papuce'];
   }

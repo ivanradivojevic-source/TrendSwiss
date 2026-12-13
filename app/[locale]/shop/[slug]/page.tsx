@@ -67,7 +67,7 @@ export default async function ProductPage({
               </span>
             </p>
           ) : null}
-          <p className="mt-4 text-neutral-600">{product.description[loc]}</p>
+          <p className="mt-4 whitespace-pre-line text-neutral-600">{product.description[loc]}</p>
           {priceText ? (
             <p className="mt-4 text-lg font-semibold text-red-600">{priceText}</p>
           ) : null}

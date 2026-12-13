@@ -1,5 +1,5 @@
 import type { Product, Locale } from '@/data/products';
-import { formatProductPriceLabel, productHasPrice } from '@/src/lib/productPrice';
+import { formatProductPriceLabel, isShopVisible } from '@/src/lib/productPrice';
 
 export type ProductSearchHit = {
   slug: string;
@@ -63,7 +63,7 @@ export function searchShopProducts(
   const hits: ProductSearchHit[] = [];
 
   for (const p of catalog) {
-    if (!productHasPrice(p)) continue;
+    if (!isShopVisible(p)) continue;
     const score = scoreProduct(q, p, locale);
     if (score <= 0) continue;
 

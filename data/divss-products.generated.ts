@@ -8,31 +8,39 @@ export const divssProducts = [
     "brand": "divss",
     "articleNumber": "003-3-001",
     "name": {
-      "de": "Kinderpantoffeln",
-      "en": "Children's slippers",
-      "fr": "Pantoufles enfants",
-      "it": "Pantofole bambini"
+      "de": "Lammi",
+      "en": "Lammi",
+      "fr": "Lammi",
+      "it": "Lammi"
     },
     "description": {
-      "de": "Kinderpantoffeln von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Children's slippers by DIVSS. Catalog model for Switzerland.",
-      "fr": "Pantoufles enfants de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Pantofole bambini di DIVSS. Modello catalogo per la Svizzera."
+      "de": "Kinder-Hausschuh mit Fellfutter. Weiches Fellfutter mit hohem Kragen, Klettverschluss, verstärkte Zehenkappe. Farbe: Braun / Dunkelgrau.\nGrössen: 18–30",
+      "en": "Children's house slipper with fur lining. Soft high collar, Velcro closure, reinforced toe cap. Colours: brown / dark grey.\nSizes: 18–30",
+      "fr": "Chausson enfant avec doublure fourrure. Col haut, fermeture Velcro, bout renforcé. Couleurs : brun / gris foncé.\nTailles : 18–30",
+      "it": "Pantofola bambini con fodera in pelliccia. Collo alto, chiusura a strappo, punta rinforzata. Colori: marrone / grigio scuro.\nTaglie: 18–30"
     },
-    "image": "/suppliers/divss/003-3-001/f78583e87766.jpg",
+    "image": "/suppliers/divss/003-3-001/96e421b4879a.jpg",
     "images": [
-      "/suppliers/divss/003-3-001/f78583e87766.jpg",
-      "/suppliers/divss/003-3-001/0b0c3c556672.jpg",
-      "/suppliers/divss/003-3-001/ee5e44f95a4c.jpg",
-      "/suppliers/divss/003-3-001/8a9b90aac16f.jpg",
-      "/suppliers/divss/003-3-001/33fdb4dd3f1c.jpg",
-      "/suppliers/divss/003-3-001/84581bce02af.jpg",
-      "/suppliers/divss/003-3-001/fc40595beb9a.jpg",
-      "/suppliers/divss/003-3-001/750b095bce1e.jpg",
-      "/suppliers/divss/003-3-001/1347e6d9183b.jpg",
-      "/suppliers/divss/003-3-001/a20d4a6080ef.jpg"
+      "/suppliers/divss/003-3-001/96e421b4879a.jpg",
+      "/suppliers/divss/003-3-001/ffdf494cd98c.jpg",
+      "/suppliers/divss/003-3-001/ab3fd9ab1537.jpg",
+      "/suppliers/divss/003-3-001/f7dbb74e95aa.jpg",
+      "/suppliers/divss/003-3-001/10f7a6e01b83.jpg",
+      "/suppliers/divss/003-3-001/f43635e29047.jpg",
+      "/suppliers/divss/003-3-001/2da26e365474.jpg",
+      "/suppliers/divss/003-3-001/ee01c46d8fe4.jpg",
+      "/suppliers/divss/003-3-001/3f0a716214bb.jpg"
     ],
     "sizes": [
+      {
+        "id": "18",
+        "label": {
+          "de": "18",
+          "fr": "18",
+          "en": "18",
+          "it": "18"
+        }
+      },
       {
         "id": "19",
         "label": {
@@ -151,6 +159,13 @@ export const divssProducts = [
     ],
     "variants": [
       {
+        "size": "18",
+        "color": "default",
+        "sku": "DIVSS-003-3-001-18",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
         "size": "19",
         "color": "default",
         "sku": "DIVSS-003-3-001-19",
@@ -237,28 +252,272 @@ export const divssProducts = [
     ]
   },
   {
+    "id": "divss-003-3-002",
+    "slug": "divss-003-3-002",
+    "category": "children",
+    "brand": "divss",
+    "articleNumber": "003-3-002",
+    "name": {
+      "de": "Rigi",
+      "en": "Rigi",
+      "fr": "Rigi",
+      "it": "Rigi"
+    },
+    "description": {
+      "de": "Kinder-Hausschuh aus Wolle. Natürliche Wolle, warm und atmungsaktiv, Klettverschluss, wechselbare Einlage aus Wollfilz. Farben: Rot, Marineblau, Grau, Rosa, Flieder.\nGrössen: 18–30",
+      "en": "Children's wool house slipper. Natural wool, warm and breathable, Velcro, replaceable wool-felt insole. Colours: red, navy, grey, pink, lilac.\nSizes: 18–30",
+      "fr": "Chausson enfant en laine. Laine naturelle, chaud et respirant, Velcro, semelle en feutre de laine interchangeable. Couleurs : rouge, marine, gris, rose, lilas.\nTailles : 18–30",
+      "it": "Pantofola bambini in lana. Lana naturale, calda e traspirante, chiusura a strappo, soletta in feltro di lana intercambiabile. Colori: rosso, blu navy, grigio, rosa, lilla.\nTaglie: 18–30"
+    },
+    "image": "/suppliers/divss/003-3-002/479af7f9b3b0.jpg",
+    "images": [
+      "/suppliers/divss/003-3-002/479af7f9b3b0.jpg"
+    ],
+    "sizes": [
+      {
+        "id": "18",
+        "label": {
+          "de": "18",
+          "fr": "18",
+          "en": "18",
+          "it": "18"
+        }
+      },
+      {
+        "id": "19",
+        "label": {
+          "de": "19",
+          "fr": "19",
+          "en": "19",
+          "it": "19"
+        }
+      },
+      {
+        "id": "20",
+        "label": {
+          "de": "20",
+          "fr": "20",
+          "en": "20",
+          "it": "20"
+        }
+      },
+      {
+        "id": "21",
+        "label": {
+          "de": "21",
+          "fr": "21",
+          "en": "21",
+          "it": "21"
+        }
+      },
+      {
+        "id": "22",
+        "label": {
+          "de": "22",
+          "fr": "22",
+          "en": "22",
+          "it": "22"
+        }
+      },
+      {
+        "id": "23",
+        "label": {
+          "de": "23",
+          "fr": "23",
+          "en": "23",
+          "it": "23"
+        }
+      },
+      {
+        "id": "24",
+        "label": {
+          "de": "24",
+          "fr": "24",
+          "en": "24",
+          "it": "24"
+        }
+      },
+      {
+        "id": "25",
+        "label": {
+          "de": "25",
+          "fr": "25",
+          "en": "25",
+          "it": "25"
+        }
+      },
+      {
+        "id": "26",
+        "label": {
+          "de": "26",
+          "fr": "26",
+          "en": "26",
+          "it": "26"
+        }
+      },
+      {
+        "id": "27",
+        "label": {
+          "de": "27",
+          "fr": "27",
+          "en": "27",
+          "it": "27"
+        }
+      },
+      {
+        "id": "28",
+        "label": {
+          "de": "28",
+          "fr": "28",
+          "en": "28",
+          "it": "28"
+        }
+      },
+      {
+        "id": "29",
+        "label": {
+          "de": "29",
+          "fr": "29",
+          "en": "29",
+          "it": "29"
+        }
+      },
+      {
+        "id": "30",
+        "label": {
+          "de": "30",
+          "fr": "30",
+          "en": "30",
+          "it": "30"
+        }
+      }
+    ],
+    "colors": [
+      {
+        "id": "default",
+        "label": "—",
+        "hex": "#737373"
+      }
+    ],
+    "variants": [
+      {
+        "size": "18",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-18",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "19",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-19",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "20",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-20",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "21",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-21",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "22",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-22",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "23",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-23",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "24",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-24",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "25",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-25",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "26",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-26",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "27",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-27",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "28",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-28",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "29",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-29",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "30",
+        "color": "default",
+        "sku": "DIVSS-003-3-002-30",
+        "priceCHF": null,
+        "stock": 1
+      }
+    ]
+  },
+  {
     "id": "divss-003-2-001",
     "slug": "divss-003-2-001",
     "category": "women",
     "brand": "divss",
     "articleNumber": "003-2-001",
     "name": {
-      "de": "Damenclogs Model 3",
-      "en": "Women's clogs Model 3",
-      "fr": "Sabots femmes modèle 3",
-      "it": "Zoccoli donna modello 3"
+      "de": "Nuvola",
+      "en": "Nuvola",
+      "fr": "Nuvola",
+      "it": "Nuvola"
     },
     "description": {
-      "de": "Damenclogs Model 3 von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Women's clogs Model 3 by DIVSS. Catalog model for Switzerland.",
-      "fr": "Sabots femmes modèle 3 de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Zoccoli donna modello 3 di DIVSS. Modello catalogo per la Svizzera."
+      "de": "Nuvola – Wollfilz-Clog für Damen. Breite Farbpalette (Beige, Grau, Blau, Grün, Senfgelb, Orange, Bordeaux u. a.).\nGrössen: 36–41",
+      "en": "Nuvola – women's wool-felt clog. Wide colour range (beige, grey, blue, green, mustard, orange, Bordeaux and more).\nSizes: 36–41",
+      "fr": "Nuvola – sabot femme en feutre de laine. Large palette de couleurs (beige, gris, bleu, vert, moutarde, orange, bordeaux, etc.).\nTailles : 36–41",
+      "it": "Nuvola – zoccolo donna in feltro di lana. Ampia gamma di colori (beige, grigio, blu, verde, senape, arancio, bordeaux, ecc.).\nTaglie: 36–41"
     },
-    "image": "/suppliers/divss/003-2-001/f68f539d4fed.jpg",
+    "image": "/suppliers/divss/003-2-001/58d63c6e545b.jpg",
     "images": [
-      "/suppliers/divss/003-2-001/f68f539d4fed.jpg",
-      "/suppliers/divss/003-2-001/b3d9ebadd0cc.jpg",
-      "/suppliers/divss/003-2-001/28d128a54544.jpg"
+      "/suppliers/divss/003-2-001/58d63c6e545b.jpg",
+      "/suppliers/divss/003-2-001/e6ac525becf2.jpg",
+      "/suppliers/divss/003-2-001/5ae835d761e7.jpg",
+      "/suppliers/divss/003-2-001/e0bebcfa344f.jpg",
+      "/suppliers/divss/003-2-001/2146ff3f3bd4.jpg"
     ],
     "sizes": [
       {
@@ -375,22 +634,25 @@ export const divssProducts = [
     "brand": "divss",
     "articleNumber": "003-2-002",
     "name": {
-      "de": "Damenclogs Model 2",
-      "en": "Women's clogs Model 2",
-      "fr": "Sabots femmes modèle 2",
-      "it": "Zoccoli donna modello 2"
+      "de": "Swiss Cross",
+      "en": "Swiss Cross",
+      "fr": "Swiss Cross",
+      "it": "Swiss Cross"
     },
     "description": {
-      "de": "Damenclogs Model 2 von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Women's clogs Model 2 by DIVSS. Catalog model for Switzerland.",
-      "fr": "Sabots femmes modèle 2 de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Zoccoli donna modello 2 di DIVSS. Modello catalogo per la Svizzera."
+      "de": "Swiss Cross – Damen-Hausschuh im Rot der Schweizer Flagge. Hohe Qualität und Tragkomfort; auf Wunsch weitere Materialien und Farben.\nGrössen: 36–41",
+      "en": "Swiss Cross – women's house slipper in Swiss-flag red. High quality and comfort; other materials and colours on request.\nSizes: 36–41",
+      "fr": "Swiss Cross – chausson femme rouge drapeau suisse. Haute qualité et confort ; autres matières et couleurs sur demande.\nTailles : 36–41",
+      "it": "Swiss Cross – pantofola donna rosso bandiera svizzera. Alta qualità e comfort; altri materiali e colori su richiesta.\nTaglie: 36–41"
     },
-    "image": "/suppliers/divss/003-2-002/4f343d82db27.jpg",
+    "image": "/suppliers/divss/003-2-002/fbf60e8b7dc5.jpg",
     "images": [
-      "/suppliers/divss/003-2-002/4f343d82db27.jpg",
-      "/suppliers/divss/003-2-002/fff0ab3616ca.jpg",
-      "/suppliers/divss/003-2-002/9387e1608a9c.jpg"
+      "/suppliers/divss/003-2-002/fbf60e8b7dc5.jpg",
+      "/suppliers/divss/003-2-002/9c7daf39548c.jpg",
+      "/suppliers/divss/003-2-002/ab3fca1b86a8.jpg",
+      "/suppliers/divss/003-2-002/124a317f7f71.jpg",
+      "/suppliers/divss/003-2-002/eeb56d9adaae.jpg",
+      "/suppliers/divss/003-2-002/4260e648597b.jpg"
     ],
     "sizes": [
       {
@@ -507,21 +769,32 @@ export const divssProducts = [
     "brand": "divss",
     "articleNumber": "003-2-003",
     "name": {
-      "de": "Damenclogs Model 1",
-      "en": "Women's clogs Model 1",
-      "fr": "Sabots femmes modèle 1",
-      "it": "Zoccoli donna modello 1"
+      "de": "Damen-Holzschuhe",
+      "en": "Women's wooden clogs",
+      "fr": "Sabots femmes en bois",
+      "it": "Zoccoli donna in legno"
     },
     "description": {
-      "de": "Damenclogs Model 1 von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Women's clogs Model 1 by DIVSS. Catalog model for Switzerland.",
-      "fr": "Sabots femmes modèle 1 de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Zoccoli donna modello 1 di DIVSS. Modello catalogo per la Svizzera."
+      "de": "Damen-Holzschuhe – handgefertigte Holzschuhe und Clogs aus bestem Holz und Naturleder. Ausgewählt für den Schweizer Markt.\nGrössen: 36–41 (je nach Modell). Bei Interesse am Holzschuh-Programm aktuellen Katalog anfragen.",
+      "en": "Women's wooden clogs – handcrafted wood clogs from fine wood and natural leather. Selected for the Swiss market.\nSizes: 36–41 (depending on model). Ask for the current catalogue for the wood-clog range.",
+      "fr": "Sabots femmes en bois – sabots artisanaux en bois et cuir naturel. Sélectionnés pour le marché suisse.\nTailles : 36–41 (selon modèle). Demandez le catalogue actuel pour le programme bois.",
+      "it": "Zoccoli donna in legno – zoccoli artigianali in legno e pelle naturale. Selezionati per il mercato svizzero.\nTaglie: 36–41 (a seconda del modello). Richiedete il catalogo attuale della linea legno."
     },
-    "image": "/suppliers/divss/003-2-003/e282f4764f5c.jpg",
+    "image": "/suppliers/divss/003-2-003/c4e4001d43b9.jpg",
     "images": [
-      "/suppliers/divss/003-2-003/e282f4764f5c.jpg",
-      "/suppliers/divss/003-2-003/2f126520e9c7.jpg"
+      "/suppliers/divss/003-2-003/c4e4001d43b9.jpg",
+      "/suppliers/divss/003-2-003/702aadb3e03d.jpg",
+      "/suppliers/divss/003-2-003/10e8b361a305.jpg",
+      "/suppliers/divss/003-2-003/01baaf1f8130.jpg",
+      "/suppliers/divss/003-2-003/7169c3924451.jpg",
+      "/suppliers/divss/003-2-003/738a8ee78d30.jpg",
+      "/suppliers/divss/003-2-003/26fed3284cb2.jpg",
+      "/suppliers/divss/003-2-003/7265bfe63fff.jpg",
+      "/suppliers/divss/003-2-003/4ed4e2e13969.jpg",
+      "/suppliers/divss/003-2-003/8a438ca52c1a.jpg",
+      "/suppliers/divss/003-2-003/eb77d48cdbe1.jpg",
+      "/suppliers/divss/003-2-003/c26700419982.jpg",
+      "/suppliers/divss/003-2-003/9f6409d7e5be.jpg"
     ],
     "sizes": [
       {
@@ -632,28 +905,430 @@ export const divssProducts = [
     ]
   },
   {
-    "id": "divss-003-2-004",
-    "slug": "divss-003-2-004",
-    "category": "women",
+    "id": "divss-003-1-003",
+    "slug": "divss-003-1-003",
+    "category": "men",
     "brand": "divss",
-    "articleNumber": "003-2-004",
+    "articleNumber": "003-1-003",
     "name": {
-      "de": "Damensandalen",
-      "en": "Women's sandals",
-      "fr": "Sandales femmes",
-      "it": "Sandali donna"
+      "de": "Alpino",
+      "en": "Alpino",
+      "fr": "Alpino",
+      "it": "Alpino"
     },
     "description": {
-      "de": "Damensandalen von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Women's sandals by DIVSS. Catalog model for Switzerland.",
-      "fr": "Sandales femmes de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Sandali donna di DIVSS. Modello catalogo per la Svizzera."
+      "de": "Alpino – Wollfilz-Clog für Herren. Farbvielfalt: Grau, Anthrazit, Taupe, Braun, Oliv, Marineblau, Schwarz u. a.\nGrössen: 40/41–46/47",
+      "en": "Alpino – men's wool-felt clog. Colours include grey, anthracite, taupe, brown, olive, navy, black and more.\nSizes: 40/41–46/47",
+      "fr": "Alpino – sabot homme en feutre de laine. Couleurs : gris, anthracite, taupe, brun, olive, marine, noir, etc.\nTailles : 40/41–46/47",
+      "it": "Alpino – zoccolo uomo in feltro di lana. Colori: grigio, antracite, taupe, marrone, oliva, blu navy, nero, ecc.\nTaglie: 40/41–46/47"
     },
-    "image": "/suppliers/divss/003-2-004/98a791237250.jpg",
+    "image": "/suppliers/divss/003-1-003/a87926e1f113.jpg",
     "images": [
-      "/suppliers/divss/003-2-004/98a791237250.jpg",
-      "/suppliers/divss/003-2-004/05f41d6430a1.jpg",
-      "/suppliers/divss/003-2-004/52bdf7044996.jpg"
+      "/suppliers/divss/003-1-003/a87926e1f113.jpg",
+      "/suppliers/divss/003-1-003/858ace1b834f.jpg",
+      "/suppliers/divss/003-1-003/bbeda0f02320.jpg"
+    ],
+    "sizes": [
+      {
+        "id": "40-41",
+        "label": {
+          "de": "40/41",
+          "fr": "40/41",
+          "en": "40/41",
+          "it": "40/41"
+        }
+      },
+      {
+        "id": "42",
+        "label": {
+          "de": "42",
+          "fr": "42",
+          "en": "42",
+          "it": "42"
+        }
+      },
+      {
+        "id": "43",
+        "label": {
+          "de": "43",
+          "fr": "43",
+          "en": "43",
+          "it": "43"
+        }
+      },
+      {
+        "id": "44",
+        "label": {
+          "de": "44",
+          "fr": "44",
+          "en": "44",
+          "it": "44"
+        }
+      },
+      {
+        "id": "45",
+        "label": {
+          "de": "45",
+          "fr": "45",
+          "en": "45",
+          "it": "45"
+        }
+      },
+      {
+        "id": "46-47",
+        "label": {
+          "de": "46/47",
+          "fr": "46/47",
+          "en": "46/47",
+          "it": "46/47"
+        }
+      }
+    ],
+    "colors": [
+      {
+        "id": "default",
+        "label": "—",
+        "hex": "#737373"
+      }
+    ],
+    "variants": [
+      {
+        "size": "40-41",
+        "color": "default",
+        "sku": "DIVSS-003-1-003-40-41",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "42",
+        "color": "default",
+        "sku": "DIVSS-003-1-003-42",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "43",
+        "color": "default",
+        "sku": "DIVSS-003-1-003-43",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "44",
+        "color": "default",
+        "sku": "DIVSS-003-1-003-44",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "45",
+        "color": "default",
+        "sku": "DIVSS-003-1-003-45",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "46-47",
+        "color": "default",
+        "sku": "DIVSS-003-1-003-46-47",
+        "priceCHF": null,
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "divss-003-1-004",
+    "slug": "divss-003-1-004",
+    "category": "men",
+    "brand": "divss",
+    "articleNumber": "003-1-004",
+    "name": {
+      "de": "Montana",
+      "en": "Montana",
+      "fr": "Montana",
+      "it": "Montana"
+    },
+    "description": {
+      "de": "Montana – Wollfilz-Hausschuh für Herren. Dieselbe Farbpalette wie Alpino (Hellgrau, Grau, Anthrazit, Schwarz, Taupe, Braun, Oliv, Marineblau).\nGrössen: 40/41–46/47",
+      "en": "Montana – men's wool-felt house slipper. Same colour palette as Alpino (light grey, grey, anthracite, black, taupe, brown, olive, navy).\nSizes: 40/41–46/47",
+      "fr": "Montana – chausson homme en feutre de laine. Même palette qu’Alpino (gris clair, gris, anthracite, noir, taupe, brun, olive, marine).\nTailles : 40/41–46/47",
+      "it": "Montana – pantofola uomo in feltro di lana. Stessa palette di Alpino (grigio chiaro, grigio, antracite, nero, taupe, marrone, oliva, blu navy).\nTaglie: 40/41–46/47"
+    },
+    "image": "/suppliers/divss/003-1-004/a269ae7e6db0.jpg",
+    "images": [
+      "/suppliers/divss/003-1-004/a269ae7e6db0.jpg",
+      "/suppliers/divss/003-1-004/135b90f4b818.jpg",
+      "/suppliers/divss/003-1-004/ed8da4ffec2e.jpg",
+      "/suppliers/divss/003-1-004/79543bbe346e.jpg",
+      "/suppliers/divss/003-1-004/4d7752745f6a.jpg",
+      "/suppliers/divss/003-1-004/767dbf86d605.jpg",
+      "/suppliers/divss/003-1-004/1e94bb51c06c.jpg"
+    ],
+    "sizes": [
+      {
+        "id": "40-41",
+        "label": {
+          "de": "40/41",
+          "fr": "40/41",
+          "en": "40/41",
+          "it": "40/41"
+        }
+      },
+      {
+        "id": "42",
+        "label": {
+          "de": "42",
+          "fr": "42",
+          "en": "42",
+          "it": "42"
+        }
+      },
+      {
+        "id": "43",
+        "label": {
+          "de": "43",
+          "fr": "43",
+          "en": "43",
+          "it": "43"
+        }
+      },
+      {
+        "id": "44",
+        "label": {
+          "de": "44",
+          "fr": "44",
+          "en": "44",
+          "it": "44"
+        }
+      },
+      {
+        "id": "45",
+        "label": {
+          "de": "45",
+          "fr": "45",
+          "en": "45",
+          "it": "45"
+        }
+      },
+      {
+        "id": "46-47",
+        "label": {
+          "de": "46/47",
+          "fr": "46/47",
+          "en": "46/47",
+          "it": "46/47"
+        }
+      }
+    ],
+    "colors": [
+      {
+        "id": "default",
+        "label": "—",
+        "hex": "#737373"
+      }
+    ],
+    "variants": [
+      {
+        "size": "40-41",
+        "color": "default",
+        "sku": "DIVSS-003-1-004-40-41",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "42",
+        "color": "default",
+        "sku": "DIVSS-003-1-004-42",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "43",
+        "color": "default",
+        "sku": "DIVSS-003-1-004-43",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "44",
+        "color": "default",
+        "sku": "DIVSS-003-1-004-44",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "45",
+        "color": "default",
+        "sku": "DIVSS-003-1-004-45",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "46-47",
+        "color": "default",
+        "sku": "DIVSS-003-1-004-46-47",
+        "priceCHF": null,
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "divss-003-4-004",
+    "slug": "divss-003-4-004",
+    "category": "men",
+    "brand": "divss",
+    "articleNumber": "003-4-004",
+    "name": {
+      "de": "Rekrut",
+      "en": "Rekrut",
+      "fr": "Rekrut",
+      "it": "Rekrut"
+    },
+    "description": {
+      "de": "Rekrut – Unisex-Unikat aus originalen Schweizer Armeedecken (Wollfilz). Ein Stück Geschichte; ideal als Werbeartikel oder Geschenk.\nGrössen: 41–46",
+      "en": "Rekrut – unique unisex slipper made from original Swiss army blankets (wool felt). A piece of history; ideal as a promo item or gift.\nSizes: 41–46",
+      "fr": "Rekrut – chausson unisexe unique en couvertures d’armée suisses d’origine (feutre de laine). Un morceau d’histoire ; idéal en objet promo ou cadeau.\nTailles : 41–46",
+      "it": "Rekrut – pantofola unisex unica da coperte originali dell’esercito svizzero (feltro di lana). Un pezzo di storia; ideale come articolo promo o regalo.\nTaglie: 41–46"
+    },
+    "image": "/suppliers/divss/003-4-004/7995968f42c8.jpg",
+    "images": [
+      "/suppliers/divss/003-4-004/7995968f42c8.jpg",
+      "/suppliers/divss/003-4-004/5814763f5b34.jpg",
+      "/suppliers/divss/003-4-004/9780c5e6e4ff.jpg",
+      "/suppliers/divss/003-4-004/c0558006912d.jpg"
+    ],
+    "sizes": [
+      {
+        "id": "41",
+        "label": {
+          "de": "41",
+          "fr": "41",
+          "en": "41",
+          "it": "41"
+        }
+      },
+      {
+        "id": "42",
+        "label": {
+          "de": "42",
+          "fr": "42",
+          "en": "42",
+          "it": "42"
+        }
+      },
+      {
+        "id": "43",
+        "label": {
+          "de": "43",
+          "fr": "43",
+          "en": "43",
+          "it": "43"
+        }
+      },
+      {
+        "id": "44",
+        "label": {
+          "de": "44",
+          "fr": "44",
+          "en": "44",
+          "it": "44"
+        }
+      },
+      {
+        "id": "45",
+        "label": {
+          "de": "45",
+          "fr": "45",
+          "en": "45",
+          "it": "45"
+        }
+      },
+      {
+        "id": "46",
+        "label": {
+          "de": "46",
+          "fr": "46",
+          "en": "46",
+          "it": "46"
+        }
+      }
+    ],
+    "colors": [
+      {
+        "id": "default",
+        "label": "—",
+        "hex": "#737373"
+      }
+    ],
+    "variants": [
+      {
+        "size": "41",
+        "color": "default",
+        "sku": "DIVSS-003-4-004-41",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "42",
+        "color": "default",
+        "sku": "DIVSS-003-4-004-42",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "43",
+        "color": "default",
+        "sku": "DIVSS-003-4-004-43",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "44",
+        "color": "default",
+        "sku": "DIVSS-003-4-004-44",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "45",
+        "color": "default",
+        "sku": "DIVSS-003-4-004-45",
+        "priceCHF": null,
+        "stock": 1
+      },
+      {
+        "size": "46",
+        "color": "default",
+        "sku": "DIVSS-003-4-004-46",
+        "priceCHF": null,
+        "stock": 1
+      }
+    ]
+  },
+  {
+    "id": "divss-003-4-005",
+    "slug": "divss-003-4-005",
+    "category": "men",
+    "brand": "divss",
+    "articleNumber": "003-4-005",
+    "name": {
+      "de": "Arosa",
+      "en": "Arosa",
+      "fr": "Arosa",
+      "it": "Arosa"
+    },
+    "description": {
+      "de": "Arosa – Unisex-Filzclog mit Schnalle, Wollfilz oder Vegan-Filz. Langjährig bewährt; 11 Farben (u. a. Braun, Dunkelblau, Hellgrau, Dunkelgrau, Rosa, Bordeaux, Lila, Pink, Weiss, Grün, Schwarz).\nGrössen: 36–46",
+      "en": "Arosa – unisex felt clog with buckle, wool felt or vegan felt. Long proven; 11 colours (brown, navy, light/dark grey, pink, Bordeaux, lilac, hot pink, white, green, black and more).\nSizes: 36–46",
+      "fr": "Arosa – sabot unisexe en feutre avec boucle, feutre de laine ou végane. Éprouvé ; 11 couleurs (brun, marine, gris clair/foncé, rose, bordeaux, lilas, rose vif, blanc, vert, noir, etc.).\nTailles : 36–46",
+      "it": "Arosa – zoccolo unisex in feltro con fibbia, feltro di lana o vegano. Collaudato; 11 colori (marrone, blu navy, grigio chiaro/scuro, rosa, bordeaux, lilla, fucsia, bianco, verde, nero, ecc.).\nTaglie: 36–46"
+    },
+    "image": "/suppliers/divss/003-4-005/8bd4c25e1db6.jpg",
+    "images": [
+      "/suppliers/divss/003-4-005/8bd4c25e1db6.jpg",
+      "/suppliers/divss/003-4-005/436df6f14ee7.jpg",
+      "/suppliers/divss/003-4-005/d1a5a0927f54.jpg",
+      "/suppliers/divss/003-4-005/e35384231d7e.jpg"
     ],
     "sizes": [
       {
@@ -709,135 +1384,50 @@ export const divssProducts = [
           "en": "41",
           "it": "41"
         }
-      }
-    ],
-    "colors": [
-      {
-        "id": "default",
-        "label": "—",
-        "hex": "#737373"
-      }
-    ],
-    "variants": [
-      {
-        "size": "36",
-        "color": "default",
-        "sku": "DIVSS-003-2-004-36",
-        "priceCHF": null,
-        "stock": 1
       },
       {
-        "size": "37",
-        "color": "default",
-        "sku": "DIVSS-003-2-004-37",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "38",
-        "color": "default",
-        "sku": "DIVSS-003-2-004-38",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "39",
-        "color": "default",
-        "sku": "DIVSS-003-2-004-39",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "40",
-        "color": "default",
-        "sku": "DIVSS-003-2-004-40",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "41",
-        "color": "default",
-        "sku": "DIVSS-003-2-004-41",
-        "priceCHF": null,
-        "stock": 1
-      }
-    ]
-  },
-  {
-    "id": "divss-003-2-005",
-    "slug": "divss-003-2-005",
-    "category": "women",
-    "brand": "divss",
-    "articleNumber": "003-2-005",
-    "name": {
-      "de": "Damenpantoffeln",
-      "en": "Women's slippers",
-      "fr": "Pantoufles femmes",
-      "it": "Pantofole donna"
-    },
-    "description": {
-      "de": "Damenpantoffeln von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Women's slippers by DIVSS. Catalog model for Switzerland.",
-      "fr": "Pantoufles femmes de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Pantofole donna di DIVSS. Modello catalogo per la Svizzera."
-    },
-    "image": "/suppliers/divss/003-2-005/c682a22278a2.jpg",
-    "images": [
-      "/suppliers/divss/003-2-005/c682a22278a2.jpg"
-    ],
-    "sizes": [
-      {
-        "id": "36",
+        "id": "42",
         "label": {
-          "de": "36",
-          "fr": "36",
-          "en": "36",
-          "it": "36"
+          "de": "42",
+          "fr": "42",
+          "en": "42",
+          "it": "42"
         }
       },
       {
-        "id": "37",
+        "id": "43",
         "label": {
-          "de": "37",
-          "fr": "37",
-          "en": "37",
-          "it": "37"
+          "de": "43",
+          "fr": "43",
+          "en": "43",
+          "it": "43"
         }
       },
       {
-        "id": "38",
+        "id": "44",
         "label": {
-          "de": "38",
-          "fr": "38",
-          "en": "38",
-          "it": "38"
+          "de": "44",
+          "fr": "44",
+          "en": "44",
+          "it": "44"
         }
       },
       {
-        "id": "39",
+        "id": "45",
         "label": {
-          "de": "39",
-          "fr": "39",
-          "en": "39",
-          "it": "39"
+          "de": "45",
+          "fr": "45",
+          "en": "45",
+          "it": "45"
         }
       },
       {
-        "id": "40",
+        "id": "46",
         "label": {
-          "de": "40",
-          "fr": "40",
-          "en": "40",
-          "it": "40"
-        }
-      },
-      {
-        "id": "41",
-        "label": {
-          "de": "41",
-          "fr": "41",
-          "en": "41",
-          "it": "41"
+          "de": "46",
+          "fr": "46",
+          "en": "46",
+          "it": "46"
         }
       }
     ],
@@ -852,707 +1442,77 @@ export const divssProducts = [
       {
         "size": "36",
         "color": "default",
-        "sku": "DIVSS-003-2-005-36",
+        "sku": "DIVSS-003-4-005-36",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "37",
         "color": "default",
-        "sku": "DIVSS-003-2-005-37",
+        "sku": "DIVSS-003-4-005-37",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "38",
         "color": "default",
-        "sku": "DIVSS-003-2-005-38",
+        "sku": "DIVSS-003-4-005-38",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "39",
         "color": "default",
-        "sku": "DIVSS-003-2-005-39",
+        "sku": "DIVSS-003-4-005-39",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "40",
         "color": "default",
-        "sku": "DIVSS-003-2-005-40",
+        "sku": "DIVSS-003-4-005-40",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "41",
         "color": "default",
-        "sku": "DIVSS-003-2-005-41",
-        "priceCHF": null,
-        "stock": 1
-      }
-    ]
-  },
-  {
-    "id": "divss-003-1-001",
-    "slug": "divss-003-1-001",
-    "category": "men",
-    "brand": "divss",
-    "articleNumber": "003-1-001",
-    "name": {
-      "de": "Herrenhausschuhe",
-      "en": "Men's house slippers",
-      "fr": "Pantoufles hommes",
-      "it": "Pantofole uomo"
-    },
-    "description": {
-      "de": "Herrenhausschuhe von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Men's house slippers by DIVSS. Catalog model for Switzerland.",
-      "fr": "Pantoufles hommes de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Pantofole uomo di DIVSS. Modello catalogo per la Svizzera."
-    },
-    "image": "/suppliers/divss/003-1-001/ca2cfcc584d4.jpg",
-    "images": [
-      "/suppliers/divss/003-1-001/ca2cfcc584d4.jpg",
-      "/suppliers/divss/003-1-001/02046409cfb0.jpg",
-      "/suppliers/divss/003-1-001/f0a8c1ef95f9.jpg",
-      "/suppliers/divss/003-1-001/9b344b2c0e53.jpg",
-      "/suppliers/divss/003-1-001/63c311747faa.jpg",
-      "/suppliers/divss/003-1-001/94a05aa3c471.jpg"
-    ],
-    "sizes": [
-      {
-        "id": "40",
-        "label": {
-          "de": "40",
-          "fr": "40",
-          "en": "40",
-          "it": "40"
-        }
-      },
-      {
-        "id": "41",
-        "label": {
-          "de": "41",
-          "fr": "41",
-          "en": "41",
-          "it": "41"
-        }
-      },
-      {
-        "id": "42",
-        "label": {
-          "de": "42",
-          "fr": "42",
-          "en": "42",
-          "it": "42"
-        }
-      },
-      {
-        "id": "43",
-        "label": {
-          "de": "43",
-          "fr": "43",
-          "en": "43",
-          "it": "43"
-        }
-      },
-      {
-        "id": "44",
-        "label": {
-          "de": "44",
-          "fr": "44",
-          "en": "44",
-          "it": "44"
-        }
-      },
-      {
-        "id": "45",
-        "label": {
-          "de": "45",
-          "fr": "45",
-          "en": "45",
-          "it": "45"
-        }
-      },
-      {
-        "id": "46",
-        "label": {
-          "de": "46",
-          "fr": "46",
-          "en": "46",
-          "it": "46"
-        }
-      },
-      {
-        "id": "47",
-        "label": {
-          "de": "47",
-          "fr": "47",
-          "en": "47",
-          "it": "47"
-        }
-      }
-    ],
-    "colors": [
-      {
-        "id": "default",
-        "label": "—",
-        "hex": "#737373"
-      }
-    ],
-    "variants": [
-      {
-        "size": "40",
-        "color": "default",
-        "sku": "DIVSS-003-1-001-40",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "41",
-        "color": "default",
-        "sku": "DIVSS-003-1-001-41",
+        "sku": "DIVSS-003-4-005-41",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "42",
         "color": "default",
-        "sku": "DIVSS-003-1-001-42",
+        "sku": "DIVSS-003-4-005-42",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "43",
         "color": "default",
-        "sku": "DIVSS-003-1-001-43",
+        "sku": "DIVSS-003-4-005-43",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "44",
         "color": "default",
-        "sku": "DIVSS-003-1-001-44",
+        "sku": "DIVSS-003-4-005-44",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "45",
         "color": "default",
-        "sku": "DIVSS-003-1-001-45",
+        "sku": "DIVSS-003-4-005-45",
         "priceCHF": null,
         "stock": 1
       },
       {
         "size": "46",
         "color": "default",
-        "sku": "DIVSS-003-1-001-46",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "47",
-        "color": "default",
-        "sku": "DIVSS-003-1-001-47",
-        "priceCHF": null,
-        "stock": 1
-      }
-    ]
-  },
-  {
-    "id": "divss-003-1-002",
-    "slug": "divss-003-1-002",
-    "category": "men",
-    "brand": "divss",
-    "articleNumber": "003-1-002",
-    "name": {
-      "de": "Herrenhausschuhe",
-      "en": "Men's house slippers",
-      "fr": "Pantoufles hommes",
-      "it": "Pantofole uomo"
-    },
-    "description": {
-      "de": "Herrenhausschuhe von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Men's house slippers by DIVSS. Catalog model for Switzerland.",
-      "fr": "Pantoufles hommes de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Pantofole uomo di DIVSS. Modello catalogo per la Svizzera."
-    },
-    "image": "/suppliers/divss/003-1-002/d58f391ddee5.jpg",
-    "images": [
-      "/suppliers/divss/003-1-002/d58f391ddee5.jpg",
-      "/suppliers/divss/003-1-002/8300f2281003.jpg",
-      "/suppliers/divss/003-1-002/d7498fbb32f1.jpg",
-      "/suppliers/divss/003-1-002/102a8e9b8451.jpg"
-    ],
-    "sizes": [
-      {
-        "id": "40",
-        "label": {
-          "de": "40",
-          "fr": "40",
-          "en": "40",
-          "it": "40"
-        }
-      },
-      {
-        "id": "41",
-        "label": {
-          "de": "41",
-          "fr": "41",
-          "en": "41",
-          "it": "41"
-        }
-      },
-      {
-        "id": "42",
-        "label": {
-          "de": "42",
-          "fr": "42",
-          "en": "42",
-          "it": "42"
-        }
-      },
-      {
-        "id": "43",
-        "label": {
-          "de": "43",
-          "fr": "43",
-          "en": "43",
-          "it": "43"
-        }
-      },
-      {
-        "id": "44",
-        "label": {
-          "de": "44",
-          "fr": "44",
-          "en": "44",
-          "it": "44"
-        }
-      },
-      {
-        "id": "45",
-        "label": {
-          "de": "45",
-          "fr": "45",
-          "en": "45",
-          "it": "45"
-        }
-      },
-      {
-        "id": "46",
-        "label": {
-          "de": "46",
-          "fr": "46",
-          "en": "46",
-          "it": "46"
-        }
-      },
-      {
-        "id": "47",
-        "label": {
-          "de": "47",
-          "fr": "47",
-          "en": "47",
-          "it": "47"
-        }
-      }
-    ],
-    "colors": [
-      {
-        "id": "default",
-        "label": "—",
-        "hex": "#737373"
-      }
-    ],
-    "variants": [
-      {
-        "size": "40",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-40",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "41",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-41",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "42",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-42",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "43",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-43",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "44",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-44",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "45",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-45",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "46",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-46",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "47",
-        "color": "default",
-        "sku": "DIVSS-003-1-002-47",
-        "priceCHF": null,
-        "stock": 1
-      }
-    ]
-  },
-  {
-    "id": "divss-003-4-001",
-    "slug": "divss-003-4-001",
-    "category": "men",
-    "brand": "divss",
-    "articleNumber": "003-4-001",
-    "name": {
-      "de": "Unisex rot",
-      "en": "Unisex red",
-      "fr": "Unisexe rouge",
-      "it": "Unisex rosso"
-    },
-    "description": {
-      "de": "Unisex rot von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Unisex red by DIVSS. Catalog model for Switzerland.",
-      "fr": "Unisexe rouge de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Unisex rosso di DIVSS. Modello catalogo per la Svizzera."
-    },
-    "image": "/suppliers/divss/003-4-001/d9213dc09f72.jpg",
-    "images": [
-      "/suppliers/divss/003-4-001/d9213dc09f72.jpg",
-      "/suppliers/divss/003-4-001/9d73fd3efb94.jpg",
-      "/suppliers/divss/003-4-001/00bfd7e668ec.jpg"
-    ],
-    "sizes": [
-      {
-        "id": "40",
-        "label": {
-          "de": "40",
-          "fr": "40",
-          "en": "40",
-          "it": "40"
-        }
-      },
-      {
-        "id": "41",
-        "label": {
-          "de": "41",
-          "fr": "41",
-          "en": "41",
-          "it": "41"
-        }
-      },
-      {
-        "id": "42",
-        "label": {
-          "de": "42",
-          "fr": "42",
-          "en": "42",
-          "it": "42"
-        }
-      },
-      {
-        "id": "43",
-        "label": {
-          "de": "43",
-          "fr": "43",
-          "en": "43",
-          "it": "43"
-        }
-      },
-      {
-        "id": "44",
-        "label": {
-          "de": "44",
-          "fr": "44",
-          "en": "44",
-          "it": "44"
-        }
-      },
-      {
-        "id": "45",
-        "label": {
-          "de": "45",
-          "fr": "45",
-          "en": "45",
-          "it": "45"
-        }
-      },
-      {
-        "id": "46",
-        "label": {
-          "de": "46",
-          "fr": "46",
-          "en": "46",
-          "it": "46"
-        }
-      },
-      {
-        "id": "47",
-        "label": {
-          "de": "47",
-          "fr": "47",
-          "en": "47",
-          "it": "47"
-        }
-      }
-    ],
-    "colors": [
-      {
-        "id": "default",
-        "label": "—",
-        "hex": "#737373"
-      }
-    ],
-    "variants": [
-      {
-        "size": "40",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-40",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "41",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-41",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "42",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-42",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "43",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-43",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "44",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-44",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "45",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-45",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "46",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-46",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "47",
-        "color": "default",
-        "sku": "DIVSS-003-4-001-47",
-        "priceCHF": null,
-        "stock": 1
-      }
-    ]
-  },
-  {
-    "id": "divss-003-4-002",
-    "slug": "divss-003-4-002",
-    "category": "men",
-    "brand": "divss",
-    "articleNumber": "003-4-002",
-    "name": {
-      "de": "Unisex grau-rot",
-      "en": "Unisex grey-red",
-      "fr": "Unisexe gris-rouge",
-      "it": "Unisex grigio-rosso"
-    },
-    "description": {
-      "de": "Unisex grau-rot von DIVSS. Katalogmodell für die Schweiz.",
-      "en": "Unisex grey-red by DIVSS. Catalog model for Switzerland.",
-      "fr": "Unisexe gris-rouge de DIVSS. Modèle catalogue pour la Suisse.",
-      "it": "Unisex grigio-rosso di DIVSS. Modello catalogo per la Svizzera."
-    },
-    "image": "/suppliers/divss/003-4-002/0b911062cb44.jpg",
-    "images": [
-      "/suppliers/divss/003-4-002/0b911062cb44.jpg",
-      "/suppliers/divss/003-4-002/a2293d2296b9.jpg",
-      "/suppliers/divss/003-4-002/ab200dcd64a3.jpg",
-      "/suppliers/divss/003-4-002/637bea1c830d.jpg",
-      "/suppliers/divss/003-4-002/59f6d4e09ded.jpg",
-      "/suppliers/divss/003-4-002/e71e9677d5d9.jpg",
-      "/suppliers/divss/003-4-002/00d160cc1403.jpg",
-      "/suppliers/divss/003-4-002/9fe065352c1c.jpg"
-    ],
-    "sizes": [
-      {
-        "id": "40",
-        "label": {
-          "de": "40",
-          "fr": "40",
-          "en": "40",
-          "it": "40"
-        }
-      },
-      {
-        "id": "41",
-        "label": {
-          "de": "41",
-          "fr": "41",
-          "en": "41",
-          "it": "41"
-        }
-      },
-      {
-        "id": "42",
-        "label": {
-          "de": "42",
-          "fr": "42",
-          "en": "42",
-          "it": "42"
-        }
-      },
-      {
-        "id": "43",
-        "label": {
-          "de": "43",
-          "fr": "43",
-          "en": "43",
-          "it": "43"
-        }
-      },
-      {
-        "id": "44",
-        "label": {
-          "de": "44",
-          "fr": "44",
-          "en": "44",
-          "it": "44"
-        }
-      },
-      {
-        "id": "45",
-        "label": {
-          "de": "45",
-          "fr": "45",
-          "en": "45",
-          "it": "45"
-        }
-      },
-      {
-        "id": "46",
-        "label": {
-          "de": "46",
-          "fr": "46",
-          "en": "46",
-          "it": "46"
-        }
-      },
-      {
-        "id": "47",
-        "label": {
-          "de": "47",
-          "fr": "47",
-          "en": "47",
-          "it": "47"
-        }
-      }
-    ],
-    "colors": [
-      {
-        "id": "default",
-        "label": "—",
-        "hex": "#737373"
-      }
-    ],
-    "variants": [
-      {
-        "size": "40",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-40",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "41",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-41",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "42",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-42",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "43",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-43",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "44",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-44",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "45",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-45",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "46",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-46",
-        "priceCHF": null,
-        "stock": 1
-      },
-      {
-        "size": "47",
-        "color": "default",
-        "sku": "DIVSS-003-4-002-47",
+        "sku": "DIVSS-003-4-005-46",
         "priceCHF": null,
         "stock": 1
       }

@@ -188,139 +188,176 @@ const divssRoot = join(root, 'catalog', 'DIVSS');
 const onRoot = join(root, 'catalog', 'ON');
 const fingoRoot = join(root, 'catalog', 'FINGO PATOFNE DEČIJE');
 
+// ——— DIVSS: names/codes/descriptions from "DIVSS Katalog .pptx" ———
+const DIVSS_PPTX = join(root, 'catalog', 'divss-source', 'pptx');
+const DIVSS_MEN_SIZE_IDS = ['40-41', '42', '43', '44', '45', '46-47'];
+const DIVSS_MEN_SIZE_LABELS: Record<string, string> = {
+  '40-41': '40/41',
+  '46-47': '46/47',
+};
+const AROSA_SIZES = ['36', '37', '38', '39', '40', '41', '42', '43', '44', '45', '46'];
+
 const MODELS: ModelDef[] = [
-  // ——— DIVSS ———
+  // ——— DIVSS (PPTX 2026/2027) ———
   {
     brand: 'divss',
     code: '003-3-001',
-    nameDe: 'Kinderpantoffeln',
-    nameEn: 'Children\'s slippers',
-    nameFr: 'Pantoufles enfants',
-    nameIt: 'Pantofole bambini',
+    nameDe: 'Lammi',
+    nameEn: 'Lammi',
+    nameFr: 'Lammi',
+    nameIt: 'Lammi',
     category: 'children',
-    folder: join(divssRoot, 'Model1 Dečije patofne'),
-    heroStem: 'fd3049b6-d9e4-4ef7-a970-0c52fc8cc418',
-    excludeStems: loadExcludeStemsFromNumbers(
-      join(root, 'catalog', 'divss-source', 'image-numbers.json'),
-      [3, 5]
+    folder: join(DIVSS_PPTX, '003-3-001'),
+    description: localized(
+      'Kinder-Hausschuh mit Fellfutter. Weiches Fellfutter mit hohem Kragen, Klettverschluss, verstärkte Zehenkappe. Farbe: Braun / Dunkelgrau.\nGrössen: 18–30',
+      'Children\'s house slipper with fur lining. Soft high collar, Velcro closure, reinforced toe cap. Colours: brown / dark grey.\nSizes: 18–30',
+      'Chausson enfant avec doublure fourrure. Col haut, fermeture Velcro, bout renforcé. Couleurs : brun / gris foncé.\nTailles : 18–30',
+      'Pantofola bambini con fodera in pelliccia. Collo alto, chiusura a strappo, punta rinforzata. Colori: marrone / grigio scuro.\nTaglie: 18–30'
     ),
-    sizes: KIDS_SIZES.filter((s) => Number(s) >= 19),
+    sizes: KIDS_SIZES,
+  },
+  {
+    brand: 'divss',
+    code: '003-3-002',
+    nameDe: 'Rigi',
+    nameEn: 'Rigi',
+    nameFr: 'Rigi',
+    nameIt: 'Rigi',
+    category: 'children',
+    folder: join(DIVSS_PPTX, '003-3-002'),
+    description: localized(
+      'Kinder-Hausschuh aus Wolle. Natürliche Wolle, warm und atmungsaktiv, Klettverschluss, wechselbare Einlage aus Wollfilz. Farben: Rot, Marineblau, Grau, Rosa, Flieder.\nGrössen: 18–30',
+      'Children\'s wool house slipper. Natural wool, warm and breathable, Velcro, replaceable wool-felt insole. Colours: red, navy, grey, pink, lilac.\nSizes: 18–30',
+      'Chausson enfant en laine. Laine naturelle, chaud et respirant, Velcro, semelle en feutre de laine interchangeable. Couleurs : rouge, marine, gris, rose, lilas.\nTailles : 18–30',
+      'Pantofola bambini in lana. Lana naturale, calda e traspirante, chiusura a strappo, soletta in feltro di lana intercambiabile. Colori: rosso, blu navy, grigio, rosa, lilla.\nTaglie: 18–30'
+    ),
+    sizes: KIDS_SIZES,
   },
   {
     brand: 'divss',
     code: '003-2-001',
-    nameDe: 'Damenclogs Model 3',
-    nameEn: 'Women\'s clogs Model 3',
-    nameFr: 'Sabots femmes modèle 3',
-    nameIt: 'Zoccoli donna modello 3',
+    nameDe: 'Nuvola',
+    nameEn: 'Nuvola',
+    nameFr: 'Nuvola',
+    nameIt: 'Nuvola',
     category: 'women',
-    folder: join(divssRoot, 'Klompe Model 3'),
-    heroStem: '185d617a-2116-42c8-8e3b-63cbca5a82e4',
+    folder: join(DIVSS_PPTX, '003-2-001'),
+    description: localized(
+      'Nuvola – Wollfilz-Clog für Damen. Breite Farbpalette (Beige, Grau, Blau, Grün, Senfgelb, Orange, Bordeaux u. a.).\nGrössen: 36–41',
+      'Nuvola – women\'s wool-felt clog. Wide colour range (beige, grey, blue, green, mustard, orange, Bordeaux and more).\nSizes: 36–41',
+      'Nuvola – sabot femme en feutre de laine. Large palette de couleurs (beige, gris, bleu, vert, moutarde, orange, bordeaux, etc.).\nTailles : 36–41',
+      'Nuvola – zoccolo donna in feltro di lana. Ampia gamma di colori (beige, grigio, blu, verde, senape, arancio, bordeaux, ecc.).\nTaglie: 36–41'
+    ),
     sizes: WOMEN_SIZES,
   },
   {
     brand: 'divss',
     code: '003-2-002',
-    nameDe: 'Damenclogs Model 2',
-    nameEn: 'Women\'s clogs Model 2',
-    nameFr: 'Sabots femmes modèle 2',
-    nameIt: 'Zoccoli donna modello 2',
+    nameDe: 'Swiss Cross',
+    nameEn: 'Swiss Cross',
+    nameFr: 'Swiss Cross',
+    nameIt: 'Swiss Cross',
     category: 'women',
-    folder: join(divssRoot, 'Klompe Model2'),
-    heroStem: 'bdf32bf3-a3af-4ed5-b96e-3bf23ce04e04',
+    folder: join(DIVSS_PPTX, '003-2-002'),
+    heroStem: 'swiss-cross-hero', // alpine lifestyle (Swiss cross)
+    excludeStems: ['pptx-image31'], // tekstura platna / nije proizvod
+    description: localized(
+      'Swiss Cross – Damen-Hausschuh im Rot der Schweizer Flagge. Hohe Qualität und Tragkomfort; auf Wunsch weitere Materialien und Farben.\nGrössen: 36–41',
+      'Swiss Cross – women\'s house slipper in Swiss-flag red. High quality and comfort; other materials and colours on request.\nSizes: 36–41',
+      'Swiss Cross – chausson femme rouge drapeau suisse. Haute qualité et confort ; autres matières et couleurs sur demande.\nTailles : 36–41',
+      'Swiss Cross – pantofola donna rosso bandiera svizzera. Alta qualità e comfort; altri materiali e colori su richiesta.\nTaglie: 36–41'
+    ),
     sizes: WOMEN_SIZES,
   },
   {
     brand: 'divss',
     code: '003-2-003',
-    nameDe: 'Damenclogs Model 1',
-    nameEn: 'Women\'s clogs Model 1',
-    nameFr: 'Sabots femmes modèle 1',
-    nameIt: 'Zoccoli donna modello 1',
+    nameDe: 'Damen-Holzschuhe',
+    nameEn: 'Women\'s wooden clogs',
+    nameFr: 'Sabots femmes en bois',
+    nameIt: 'Zoccoli donna in legno',
     category: 'women',
-    folder: join(divssRoot, 'Klompe Model1'),
-    heroStem: '6206bd10-cff2-4b27-90ce-bae32b72707d',
-    sizes: WOMEN_SIZES,
-  },
-  {
-    brand: 'divss',
-    code: '003-2-004',
-    nameDe: 'Damensandalen',
-    nameEn: 'Women\'s sandals',
-    nameFr: 'Sandales femmes',
-    nameIt: 'Sandali donna',
-    category: 'women',
-    folder: join(divssRoot, 'Sandale zenske'),
-    heroStem: '1c29a5a1-caf8-4f43-bb72-f047ab38e83b',
-    sizes: WOMEN_SIZES,
-  },
-  {
-    brand: 'divss',
-    code: '003-2-005',
-    nameDe: 'Damenpantoffeln',
-    nameEn: 'Women\'s slippers',
-    nameFr: 'Pantoufles femmes',
-    nameIt: 'Pantofole donna',
-    category: 'women',
-    folder: join(divssRoot, 'Papuce zenske'),
-    heroStem: '356b747e-2613-4c38-ae16-015c903bcb79',
-    sizes: WOMEN_SIZES,
-  },
-  {
-    brand: 'divss',
-    code: '003-1-001',
-    nameDe: 'Herrenhausschuhe',
-    nameEn: 'Men\'s house slippers',
-    nameFr: 'Pantoufles hommes',
-    nameIt: 'Pantofole uomo',
-    category: 'men',
-    folder: join(divssRoot, 'Papuce muske1'),
-    heroStem: '3126fd7f-634c-4b8f-80bb-ec58f121532a',
-    sizes: MEN_SIZES,
-  },
-  {
-    brand: 'divss',
-    code: '003-1-002',
-    nameDe: 'Herrenhausschuhe',
-    nameEn: 'Men\'s house slippers',
-    nameFr: 'Pantoufles hommes',
-    nameIt: 'Pantofole uomo',
-    category: 'men',
-    folder: join(divssRoot, 'Papuce muske2'),
-    heroStem: 'e5548309-8251-49e5-9506-850c0ce075e4',
-    sizes: MEN_SIZES,
-  },
-  {
-    brand: 'divss',
-    code: '003-4-001',
-    nameDe: 'Unisex rot',
-    nameEn: 'Unisex red',
-    nameFr: 'Unisexe rouge',
-    nameIt: 'Unisex rosso',
-    category: 'men',
-    folder: join(divssRoot, 'Unisex swiss flag', 'Model crveni'),
-    heroStem: 'dcec6215-6cef-42a7-ab71-a3c2aba1ef26',
-    excludeStems: loadExcludeStemsFromNumbers(
-      join(root, 'catalog', 'divss-source', 'image-numbers.json'),
-      [55, 52]
+    folder: join(DIVSS_PPTX, '003-2-003'),
+    heroStem: 'holzschuhe-hero', // DIVSS promo (navy wood clogs)
+    description: localized(
+      'Damen-Holzschuhe – handgefertigte Holzschuhe und Clogs aus bestem Holz und Naturleder. Ausgewählt für den Schweizer Markt.\nGrössen: 36–41 (je nach Modell). Bei Interesse am Holzschuh-Programm aktuellen Katalog anfragen.',
+      'Women\'s wooden clogs – handcrafted wood clogs from fine wood and natural leather. Selected for the Swiss market.\nSizes: 36–41 (depending on model). Ask for the current catalogue for the wood-clog range.',
+      'Sabots femmes en bois – sabots artisanaux en bois et cuir naturel. Sélectionnés pour le marché suisse.\nTailles : 36–41 (selon modèle). Demandez le catalogue actuel pour le programme bois.',
+      'Zoccoli donna in legno – zoccoli artigianali in legno e pelle naturale. Selezionati per il mercato svizzero.\nTaglie: 36–41 (a seconda del modello). Richiedete il catalogo attuale della linea legno.'
     ),
-    sizes: MEN_SIZES,
+    sizes: WOMEN_SIZES,
   },
   {
     brand: 'divss',
-    code: '003-4-002',
-    nameDe: 'Unisex grau-rot',
-    nameEn: 'Unisex grey-red',
-    nameFr: 'Unisexe gris-rouge',
-    nameIt: 'Unisex grigio-rosso',
+    code: '003-1-003',
+    nameDe: 'Alpino',
+    nameEn: 'Alpino',
+    nameFr: 'Alpino',
+    nameIt: 'Alpino',
     category: 'men',
-    folder: join(divssRoot, 'Unisex swiss flag', 'model sivo crveni'),
-    heroStem: '89c7c1f1-09a2-4641-a45d-8e5429b8668c',
-    excludeStems: loadExcludeStemsFromNumbers(
-      join(root, 'catalog', 'divss-source', 'image-numbers.json'),
-      [60]
+    folder: join(DIVSS_PPTX, '003-1-003'),
+    description: localized(
+      'Alpino – Wollfilz-Clog für Herren. Farbvielfalt: Grau, Anthrazit, Taupe, Braun, Oliv, Marineblau, Schwarz u. a.\nGrössen: 40/41–46/47',
+      'Alpino – men\'s wool-felt clog. Colours include grey, anthracite, taupe, brown, olive, navy, black and more.\nSizes: 40/41–46/47',
+      'Alpino – sabot homme en feutre de laine. Couleurs : gris, anthracite, taupe, brun, olive, marine, noir, etc.\nTailles : 40/41–46/47',
+      'Alpino – zoccolo uomo in feltro di lana. Colori: grigio, antracite, taupe, marrone, oliva, blu navy, nero, ecc.\nTaglie: 40/41–46/47'
     ),
-    sizes: MEN_SIZES,
+    sizes: DIVSS_MEN_SIZE_IDS,
+    sizeLabels: DIVSS_MEN_SIZE_LABELS,
+  },
+  {
+    brand: 'divss',
+    code: '003-1-004',
+    nameDe: 'Montana',
+    nameEn: 'Montana',
+    nameFr: 'Montana',
+    nameIt: 'Montana',
+    category: 'men',
+    folder: join(DIVSS_PPTX, '003-1-004'),
+    heroStem: 'montana-hero',
+    description: localized(
+      'Montana – Wollfilz-Hausschuh für Herren. Dieselbe Farbpalette wie Alpino (Hellgrau, Grau, Anthrazit, Schwarz, Taupe, Braun, Oliv, Marineblau).\nGrössen: 40/41–46/47',
+      'Montana – men\'s wool-felt house slipper. Same colour palette as Alpino (light grey, grey, anthracite, black, taupe, brown, olive, navy).\nSizes: 40/41–46/47',
+      'Montana – chausson homme en feutre de laine. Même palette qu’Alpino (gris clair, gris, anthracite, noir, taupe, brun, olive, marine).\nTailles : 40/41–46/47',
+      'Montana – pantofola uomo in feltro di lana. Stessa palette di Alpino (grigio chiaro, grigio, antracite, nero, taupe, marrone, oliva, blu navy).\nTaglie: 40/41–46/47'
+    ),
+    sizes: DIVSS_MEN_SIZE_IDS,
+    sizeLabels: DIVSS_MEN_SIZE_LABELS,
+  },
+  {
+    brand: 'divss',
+    code: '003-4-004',
+    nameDe: 'Rekrut',
+    nameEn: 'Rekrut',
+    nameFr: 'Rekrut',
+    nameIt: 'Rekrut',
+    category: 'men',
+    folder: join(DIVSS_PPTX, '003-4-004'),
+    heroStem: 'pptx-image49', // 4. slika → naslovna
+    description: localized(
+      'Rekrut – Unisex-Unikat aus originalen Schweizer Armeedecken (Wollfilz). Ein Stück Geschichte; ideal als Werbeartikel oder Geschenk.\nGrössen: 41–46',
+      'Rekrut – unique unisex slipper made from original Swiss army blankets (wool felt). A piece of history; ideal as a promo item or gift.\nSizes: 41–46',
+      'Rekrut – chausson unisexe unique en couvertures d’armée suisses d’origine (feutre de laine). Un morceau d’histoire ; idéal en objet promo ou cadeau.\nTailles : 41–46',
+      'Rekrut – pantofola unisex unica da coperte originali dell’esercito svizzero (feltro di lana). Un pezzo di storia; ideale come articolo promo o regalo.\nTaglie: 41–46'
+    ),
+    sizes: ['41', '42', '43', '44', '45', '46'],
+  },
+  {
+    brand: 'divss',
+    code: '003-4-005',
+    nameDe: 'Arosa',
+    nameEn: 'Arosa',
+    nameFr: 'Arosa',
+    nameIt: 'Arosa',
+    category: 'men',
+    folder: join(DIVSS_PPTX, '003-4-005'),
+    description: localized(
+      'Arosa – Unisex-Filzclog mit Schnalle, Wollfilz oder Vegan-Filz. Langjährig bewährt; 11 Farben (u. a. Braun, Dunkelblau, Hellgrau, Dunkelgrau, Rosa, Bordeaux, Lila, Pink, Weiss, Grün, Schwarz).\nGrössen: 36–46',
+      'Arosa – unisex felt clog with buckle, wool felt or vegan felt. Long proven; 11 colours (brown, navy, light/dark grey, pink, Bordeaux, lilac, hot pink, white, green, black and more).\nSizes: 36–46',
+      'Arosa – sabot unisexe en feutre avec boucle, feutre de laine ou végane. Éprouvé ; 11 couleurs (brun, marine, gris clair/foncé, rose, bordeaux, lilas, rose vif, blanc, vert, noir, etc.).\nTailles : 36–46',
+      'Arosa – zoccolo unisex in feltro con fibbia, feltro di lana o vegano. Collaudato; 11 colori (marrone, blu navy, grigio chiaro/scuro, rosa, bordeaux, lilla, fucsia, bianco, verde, nero, ecc.).\nTaglie: 36–46'
+    ),
+    sizes: AROSA_SIZES,
   },
 
   // ——— ON ———
@@ -333,9 +370,10 @@ const MODELS: ModelDef[] = [
     nameIt: 'Luna',
     category: 'children',
     folder: join(onRoot, 'Decije Patofne ON'),
-    heroStem: 'ebc956a0-9c72-4d54-8c88-be78941623f0',
-    // Screenshotovi telefona (loš kvalitet) — uklonjeni; slike su iz PowerPoint kataloga.
+    heroStem: 'pptx-image09', // 3. sleva → glavna
+    // Screenshotovi telefona + stara naslovna (1.) uklonjeni.
     excludeStems: [
+      'ebc956a0-9c72-4d54-8c88-be78941623f0', // 1. sleva
       '219af59c-c4c6-47af-aba4-df861c79d775',
       '25aaea10-6044-4456-a915-50a151c07338',
       '39f597bf-75fb-4181-8d85-a134b6a30f60',
@@ -365,7 +403,14 @@ const MODELS: ModelDef[] = [
     nameIt: 'Nori',
     category: 'children',
     folder: join(onRoot, 'Dečije papuče vuna'),
-    heroStem: 'f86c4593-6c4d-4f9b-8a9f-d26880183471',
+    heroStem: 'pptx-image18', // 5. sleva → glavna
+    excludeStems: [
+      'f86c4593-6c4d-4f9b-8a9f-d26880183471', // stara 1.
+      '9e8c4b13-7fa5-4129-a480-cc7f506cf0ee', // 7
+      'a60a5be1-27fd-408d-bb70-ce6fdc75ea5a', // 8
+      'c754016c-cc05-4868-8158-cc5b325a6a3b', // 9
+      'f20880dd-f97d-4436-bbeb-3d4d2f6123ab', // 10
+    ],
     extraDir: join(root, 'catalog', 'on-source', 'pptx', '002-3-002'),
     description: onDescription(
       ON_KIDS_SIZES_TXT,
@@ -418,7 +463,7 @@ const MODELS: ModelDef[] = [
     nameIt: 'Mila',
     category: 'women',
     folder: join(onRoot, 'Model1 Ženske Papuče vuna'),
-    heroStem: 'bd98619d-3dee-498d-a723-9c25c3c9f88b',
+    heroStem: 'pptx-image20', // 2. sleva u galeriji → glavna
     excludeStems: loadExcludeStemsFromNumbers(
       join(root, 'catalog', 'on-source', 'image-numbers.json'),
       [34, 43, 49, 50]
@@ -472,7 +517,7 @@ const MODELS: ModelDef[] = [
     nameIt: 'Nova',
     category: 'women',
     folder: join(onRoot, 'Model3 ON papuče vuna ženske'),
-    heroStem: '68d1f8c4-f8bc-41e9-86f6-d1c18c455306',
+    heroStem: 'pptx-image37', // 4. sleva u originalnoj galeriji → glavna / naslovna / #1
     extraDir: join(root, 'catalog', 'on-source', 'pptx', '002-2-004'),
     description: onDescription(
       ON_WOMEN_SIZES_TXT,
@@ -495,6 +540,7 @@ const MODELS: ModelDef[] = [
     nameIt: 'Oskar',
     category: 'men',
     folder: join(onRoot, 'Model1 ON muske papuce vuna'),
+    heroStem: 'pptx-image50', // 7. sleva → glavna
     excludeStems: loadExcludeStemsFromNumbers(
       join(root, 'catalog', 'on-source', 'image-numbers.json'),
       [82]
@@ -537,19 +583,51 @@ const MODELS: ModelDef[] = [
     category: 'children',
     folder: join(fingoRoot, 'Model1 Dečije patofne FINGO'),
     heroStem: '61eb1f9f-0a4c-42ff-9630-c46f1d90e27f', // pink, girls + bears (Rosa 2)
+    // Junior Star galerija: uklonjene loše/višak slike po poziciji (sleva).
+    excludeStems: [
+      'pptx-image4',
+      '02274cd9-a9bf-4af1-8363-00c704efaaad',
+      '09a33dce-50e9-4ecb-bd5b-63d1a2e0b9ab',
+      '26daa909-6831-4660-9b37-f1a74ee34140',
+      '35008e01-b20e-4422-8ed1-95b7a3acd07e',
+      '36628b8a-cf14-453b-97ac-973d99019f92',
+      '3e20e85e-04ff-45ea-b86b-8092859cf6c5',
+      // 10,11,13–16,18–20,22–36 (trenutni redosled)
+      '49794d8a-5859-4459-97c6-6139cb9fdacc',
+      '524aadac-857c-4380-bf89-07d7b5ba1626',
+      '7aa7ecfd-24e5-454b-af04-3cd935040dc5',
+      '7b601e83-355a-461b-93e1-976031d9d7d0',
+      '800d58e8-e2a6-4d30-adec-ba7fc8d3ea49',
+      '828266a0-b5fc-46ad-81fa-051e33c2fca2',
+      '850056ff-0bc3-49c4-9bf5-bb1252911db3',
+      '88db0edf-fa5a-4eb4-9746-69586ac181a6',
+      '9b349490-1c74-4a49-ae54-8690b1b0e6cd',
+      'a12f5e35-0e3f-4b6c-8b8e-3af4dc8720e2',
+      'b2642ca5-3397-4b0c-8eb0-935c20405501',
+      'b2ca0e3b-5d35-431b-a12b-a982f821faf8',
+      'b7f0d1f7-f776-44df-8218-ebc705b805db',
+      'bb96240b-f0bb-4d51-b145-de0f542fb791',
+      'c1e7d93a-c941-429b-95d8-8af2334d370a',
+      'c2a888c9-3ac3-4073-a05f-277562b5379d',
+      'c6b117b0-6702-4a6c-a0e9-6416bba91890',
+      'd561f1aa-037f-434b-8dea-b1abf0014c64',
+      'd8cd398f-d6b5-4336-a912-bf792803cdbd',
+      'df123426-0fab-48d6-815f-7675a135d0ff',
+      'e45847f7-8654-4c2d-aff1-879beb8bc9a5',
+      'ebbd7ac3-3577-463b-bcf4-cf2e801fd056',
+      'ee8b69f0-bbb6-4c90-bf8f-883e8618c07e',
+      'f0695012-ac0d-4885-96b7-e7051ddefce0',
+    ],
+    extraDir: join(root, 'catalog', 'fingo-source', 'pptx', '001-3-001'),
+    description: localized(
+      'Junior Star – Kinderschuhe / Hausschuhe. Dreilagiges Obermaterial (Baumwolle / Baumwolle+Polyester), verstärkte Ferse, anatomische Einlegesohle (EVA + Naturleder), aufgenähte TR-Laufsohle.\nFarben: Rosa 1 · Rosa 2 · Lila · Dunkelblau · Hellblau 1 · Hellblau 2 · Grau.\nGrössen: 18–30 · Kollektion Herbst/Winter. Individuelles Design auf Anfrage.',
+      'Junior Star – children\'s house slippers. Three-layer upper (cotton / cotton+polyester), reinforced heel, anatomical insole (EVA + natural leather), stitched-on TR outsole.\nColours: Pink 1 · Pink 2 · Lilac · Navy · Light blue 1 · Light blue 2 · Grey.\nSizes: 18–30 · Autumn/Winter collection. Custom design on request.',
+      'Junior Star – chaussons enfant. Tige triple épaisseur (coton / coton+polyester), talon renforcé, semelle anatomique (EVA + cuir naturel), semelle TR cousue.\nCouleurs : Rose 1 · Rose 2 · Lilas · Marine · Bleu clair 1 · Bleu clair 2 · Gris.\nTailles : 18–30 · Collection automne/hiver. Design personnalisé sur demande.',
+      'Junior Star – pantofole bambini. Tomaia a tre strati (cotone / cotone+poliestere), tallone rinforzato, soletta anatomica (EVA + pelle naturale), suola TR cucita.\nColori: Rosa 1 · Rosa 2 · Lilla · Blu scuro · Azzurro 1 · Azzurro 2 · Grigio.\nTaglie: 18–30 · Collezione autunno/inverno. Design personalizzato su richiesta.'
+    ),
     sizes: KIDS_SIZES,
   },
-  {
-    brand: 'fingo',
-    code: '001-3-002',
-    nameDe: 'Junior Star Model 3',
-    nameEn: 'Junior Star Model 3',
-    nameFr: 'Junior Star modèle 3',
-    nameIt: 'Junior Star modello 3',
-    category: 'children',
-    folder: join(fingoRoot, 'Model3 Dečije patofne FINGO'),
-    sizes: KIDS_SIZES,
-  },
+  // Junior Star Model 3 (001-3-002) — nije u Fingo Katalog PPTX, uklonjen iz shopa.
 ];
 
 async function publishImage(
@@ -589,37 +667,39 @@ async function buildProduct(m: ModelDef) {
   let files = listImages(m.folder);
   const exclude = new Set((m.excludeStems || []).map((s) => s.toLowerCase()));
 
-  // Hero for 003-4-002 may live in sibling folder
-  if (m.code === '003-4-002' && m.heroStem) {
-    const heroDir = join(divssRoot, 'Unisex swiss flag', 'Model crveni');
-    const hit = listImages(heroDir).find(
-      (f) => stemOf(f).toLowerCase() === m.heroStem!.toLowerCase()
-    );
-    if (hit) files = [hit, ...files];
+  files = files.filter((f) => !exclude.has(stemOf(f).toLowerCase()));
+
+  const extras = m.extraDir
+    ? listImages(m.extraDir).filter(
+        (f) =>
+          !files.includes(f) && !exclude.has(stemOf(f).toLowerCase())
+      )
+    : [];
+
+  const heroKey = m.heroStem?.toLowerCase();
+  const pickHero = (list: string[]) => {
+    if (!heroKey) return -1;
+    return list.findIndex((f) => stemOf(f).toLowerCase() === heroKey);
+  };
+
+  // Hero may live in folder or PPTX extras; remaining extras stay right after hero.
+  const folderHeroIdx = pickHero(files);
+  const extraHeroIdx = pickHero(extras);
+  if (folderHeroIdx >= 0) {
+    const [hero] = files.splice(folderHeroIdx, 1);
+    files.unshift(hero);
+    files.splice(1, 0, ...extras);
+  } else if (extraHeroIdx >= 0) {
+    const [hero] = extras.splice(extraHeroIdx, 1);
+    files.unshift(hero, ...extras);
+  } else if (extras.length) {
+    if (files.length) files.splice(1, 0, ...extras);
+    else files = extras;
   }
 
-  files = files.filter((f) => !exclude.has(stemOf(f).toLowerCase()));
   if (!files.length) {
     console.warn(`SKIP empty: ${m.brand} ${m.code} (${m.folder})`);
     return null;
-  }
-
-  // Order: hero first
-  if (m.heroStem) {
-    const idx = files.findIndex(
-      (f) => stemOf(f).toLowerCase() === m.heroStem!.toLowerCase()
-    );
-    if (idx > 0) {
-      const [hero] = files.splice(idx, 1);
-      files.unshift(hero);
-    }
-  }
-
-  // Extra images (customer PowerPoint) go right after the hero.
-  if (m.extraDir) {
-    const have = new Set(files);
-    const extra = listImages(m.extraDir).filter((f) => !have.has(f));
-    files.splice(1, 0, ...extra);
   }
 
   const pubDir = join(root, 'public', 'suppliers', m.brand, m.code);

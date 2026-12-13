@@ -79,7 +79,7 @@ export default function ProductGallery({
               src={activeSrc}
               alt={alt}
               fill
-              className="object-cover"
+              className="object-contain object-center"
               priority
               sizes="(max-width: 768px) 100vw, 50vw"
               unoptimized
@@ -124,7 +124,7 @@ export default function ProductGallery({
                 src={src}
                 alt=""
                 fill
-                className="object-cover"
+                className="object-contain object-center bg-neutral-50"
                 sizes="80px"
                 unoptimized
               />

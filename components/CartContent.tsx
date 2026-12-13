@@ -58,7 +58,7 @@ export default function CartContent() {
                   src={line.image}
                   alt={line.name}
                   fill
-                  className="object-cover"
+                  className="object-contain object-center"
                   unoptimized
                 />
               </div>

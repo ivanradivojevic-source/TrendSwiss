@@ -45,7 +45,7 @@ export default function ProductModelColorLinks({
                   src={p.image}
                   alt={colorName ?? ''}
                   fill
-                  className="object-cover"
+                  className="object-contain object-center"
                   sizes="48px"
                   unoptimized
                 />

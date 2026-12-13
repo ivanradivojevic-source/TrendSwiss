@@ -19,11 +19,10 @@ export const onProducts = [
       "fr": "Vegan Line – matériaux véganes et semelle extérieure PU en polyuréthane. Forme anatomique pour le quotidien et la maison.\nTailles: 19–30\nCouleurs: Violet · Rose clair · Rose vif · Bleu clair · Bleu foncé · Bleu\n\nRemarque importante : le fabricant ON Schuhe suit les dernières tendances européennes en matière de design de chaussons. Le design peut donc évoluer – les couleurs, le modèle et le style de fabrication restent toujours les mêmes. Sur demande, des adaptations avec ou sans semelle antidérapante ainsi qu'avec semelle intérieure anatomique, en feutre ou en EVA sont possibles.",
       "it": "Vegan Line – materiali vegani e suola in PU (poliuretano). Vestibilità anatomica per ogni giorno e per la casa.\nTaglie: 19–30\nColori: Viola · Rosa · Fucsia · Azzurro · Blu scuro · Blu\n\nAvviso importante: il produttore ON Schuhe segue le ultime tendenze europee nel design delle pantofole. Il design può quindi cambiare – colori, modello e stile di produzione restano sempre gli stessi. Su richiesta sono possibili personalizzazioni con o senza inserto antiscivolo e con soletta anatomica, in feltro o in EVA."
     },
-    "image": "/suppliers/on/002-3-001/db54c435e3da.jpg",
+    "image": "/suppliers/on/002-3-001/4369e1955d7e.jpg",
     "images": [
-      "/suppliers/on/002-3-001/db54c435e3da.jpg",
-      "/suppliers/on/002-3-001/6e466d154c74.jpg",
       "/suppliers/on/002-3-001/4369e1955d7e.jpg",
+      "/suppliers/on/002-3-001/6e466d154c74.jpg",
       "/suppliers/on/002-3-001/d4dc37029731.jpg",
       "/suppliers/on/002-3-001/92b7f6706476.jpg",
       "/suppliers/on/002-3-001/a9b29888446c.jpg",
@@ -252,19 +251,14 @@ export const onProducts = [
       "fr": "Vegan Line – matériaux véganes et semelle extérieure PU en polyuréthane. Forme anatomique pour le quotidien et la maison.\nTailles: 19–30\nCouleurs: Rose vif · Rose clair · Bleu clair · Bleu foncé",
       "it": "Vegan Line – materiali vegani e suola in PU (poliuretano). Vestibilità anatomica per ogni giorno e per la casa.\nTaglie: 19–30\nColori: Fucsia · Rosa · Azzurro · Blu scuro"
     },
-    "image": "/suppliers/on/002-3-002/e7cf38288b2a.jpg",
+    "image": "/suppliers/on/002-3-002/055780005852.jpg",
     "images": [
-      "/suppliers/on/002-3-002/e7cf38288b2a.jpg",
+      "/suppliers/on/002-3-002/055780005852.jpg",
       "/suppliers/on/002-3-002/6c4eaa048d7b.jpg",
       "/suppliers/on/002-3-002/5ca2eebab743.jpg",
       "/suppliers/on/002-3-002/5081da6e78de.jpg",
-      "/suppliers/on/002-3-002/055780005852.jpg",
       "/suppliers/on/002-3-002/6d55a5786722.jpg",
-      "/suppliers/on/002-3-002/4cbb19cf8310.jpg",
-      "/suppliers/on/002-3-002/ae1c52306a2f.jpg",
-      "/suppliers/on/002-3-002/10cfef5b2f6c.jpg",
-      "/suppliers/on/002-3-002/000f49aac345.jpg",
-      "/suppliers/on/002-3-002/e2f05a67b6ef.jpg"
+      "/suppliers/on/002-3-002/4cbb19cf8310.jpg"
     ],
     "sizes": [
       {
@@ -488,9 +482,8 @@ export const onProducts = [
       "fr": "Vegan Line – matériaux véganes et semelle extérieure PU en polyuréthane. Forme anatomique pour le quotidien et la maison.\nTailles: 36–41\nCouleurs: Blanc · Gris · Bordeaux · Bleu foncé\n\nNotre fabricant ON Schuhe dispose d'une large palette de couleurs d'un fabricant italien renommé de matériaux véganes. Nous vous présentons le modèle dans ces quatre couleurs, mais précisons qu'un grand choix de coloris est disponible.",
       "it": "Vegan Line – materiali vegani e suola in PU (poliuretano). Vestibilità anatomica per ogni giorno e per la casa.\nTaglie: 36–41\nColori: Bianco · Grigio · Bordeaux · Blu scuro\n\nIl nostro produttore ON Schuhe dispone di un'ampia gamma di colori di un rinomato produttore italiano di materiali vegani. Vi presentiamo il modello in questi quattro colori, ma precisiamo che è disponibile un'ampia scelta di colori."
     },
-    "image": "/suppliers/on/002-2-002/ebd169541797.jpg",
+    "image": "/suppliers/on/002-2-002/7cb0d9b3d0db.jpg",
     "images": [
-      "/suppliers/on/002-2-002/ebd169541797.jpg",
       "/suppliers/on/002-2-002/7cb0d9b3d0db.jpg",
       "/suppliers/on/002-2-002/3f467f8e1bb3.jpg",
       "/suppliers/on/002-2-002/5e684b011679.jpg",
@@ -507,6 +500,7 @@ export const onProducts = [
       "/suppliers/on/002-2-002/0fc1d5b44fbf.jpg",
       "/suppliers/on/002-2-002/fc68fb5e66f4.jpg",
       "/suppliers/on/002-2-002/3183f2d210c8.jpg",
+      "/suppliers/on/002-2-002/ebd169541797.jpg",
       "/suppliers/on/002-2-002/b88820dcd5ad.jpg",
       "/suppliers/on/002-2-002/bf84af3f24cb.jpg",
       "/suppliers/on/002-2-002/5936d05d5e98.jpg"
@@ -778,12 +772,11 @@ export const onProducts = [
       "fr": "Vegan Line – matériaux véganes et semelle extérieure PU en polyuréthane. Forme anatomique pour le quotidien et la maison.\nTailles: 36–41\nCouleurs: Marron · Gris · Noir · Bordeaux · Bleu foncé · Anthracite · Rose vif\n\nRemarque importante : pour ce modèle, le fabricant dispose d’une large palette de coloris de feutre végane d’un fabricant italien de haute qualité.",
       "it": "Vegan Line – materiali vegani e suola in PU (poliuretano). Vestibilità anatomica per ogni giorno e per la casa.\nTaglie: 36–41\nColori: Marrone · Grigio · Nero · Bordeaux · Blu scuro · Antracite · Fucsia\n\nAvviso importante: per questo modello il produttore dispone di un’ampia gamma di colori di feltro vegano di un produttore italiano di alta qualità."
     },
-    "image": "/suppliers/on/002-2-004/67c6b576f57c.jpg",
+    "image": "/suppliers/on/002-2-004/032c0b5aab33.jpg",
     "images": [
-      "/suppliers/on/002-2-004/67c6b576f57c.jpg",
+      "/suppliers/on/002-2-004/032c0b5aab33.jpg",
       "/suppliers/on/002-2-004/6f53f2bf2317.jpg",
       "/suppliers/on/002-2-004/475d79628166.jpg",
-      "/suppliers/on/002-2-004/032c0b5aab33.jpg",
       "/suppliers/on/002-2-004/d4c9c2ac0c67.jpg",
       "/suppliers/on/002-2-004/a48e10ed9fd4.jpg",
       "/suppliers/on/002-2-004/0990bcd5468f.jpg",
@@ -792,6 +785,7 @@ export const onProducts = [
       "/suppliers/on/002-2-004/6b87b95ad886.jpg",
       "/suppliers/on/002-2-004/96d22c1351fa.jpg",
       "/suppliers/on/002-2-004/bf95280cb4d9.jpg",
+      "/suppliers/on/002-2-004/67c6b576f57c.jpg",
       "/suppliers/on/002-2-004/d9c6f54de83a.jpg",
       "/suppliers/on/002-2-004/90e4efb484dd.jpg",
       "/suppliers/on/002-2-004/1e65a1189985.jpg",
@@ -925,18 +919,18 @@ export const onProducts = [
       "fr": "Vegan Line – matériaux véganes et semelle extérieure PU en polyuréthane. Forme anatomique pour le quotidien et la maison.\nTailles: 40/41, 42, 43, 44, 45, 46/47\nCouleurs: Marron · Brun foncé · Anthracite · Noir · Bleu clair · Bleu foncé\n\nRemarque importante : pour le modèle Oskar, notre fabricant ON Schuhe dispose d’une large palette de coloris masculins attrayants, réalisés dans des matériaux d’une qualité exceptionnelle d’un fabricant de feutre italien renommé.",
       "it": "Vegan Line – materiali vegani e suola in PU (poliuretano). Vestibilità anatomica per ogni giorno e per la casa.\nTaglie: 40/41, 42, 43, 44, 45, 46/47\nColori: Marrone · Marrone scuro · Antracite · Nero · Azzurro · Blu scuro\n\nAvviso importante: per il modello Oskar il nostro produttore ON Schuhe dispone di un’ampia gamma di attraenti colori da uomo realizzati con materiali di qualità eccezionale di un rinomato produttore italiano di feltro."
     },
-    "image": "/suppliers/on/002-1-001/6bc24a6cb72c.jpg",
+    "image": "/suppliers/on/002-1-001/f9e2a79f3f47.jpg",
     "images": [
-      "/suppliers/on/002-1-001/6bc24a6cb72c.jpg",
+      "/suppliers/on/002-1-001/f9e2a79f3f47.jpg",
       "/suppliers/on/002-1-001/641c27854eff.jpg",
       "/suppliers/on/002-1-001/dcf79cfdf24e.jpg",
       "/suppliers/on/002-1-001/53a42d33700a.jpg",
       "/suppliers/on/002-1-001/623bf66008cf.jpg",
       "/suppliers/on/002-1-001/7c901891f936.jpg",
-      "/suppliers/on/002-1-001/f9e2a79f3f47.jpg",
       "/suppliers/on/002-1-001/957dc5197645.jpg",
       "/suppliers/on/002-1-001/f8f715980ea4.jpg",
       "/suppliers/on/002-1-001/90d9ee3907e0.jpg",
+      "/suppliers/on/002-1-001/6bc24a6cb72c.jpg",
       "/suppliers/on/002-1-001/b00d86ca6b90.jpg",
       "/suppliers/on/002-1-001/9a7a46920358.jpg",
       "/suppliers/on/002-1-001/10578784f206.jpg",

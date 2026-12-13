@@ -384,7 +384,7 @@ export default function ShopCatalog({ locale }: ShopCatalogProps) {
                         src={p.image}
                         alt={p.name[locale]}
                         fill
-                        className="object-cover transition group-hover:scale-105"
+                        className="object-contain object-center transition group-hover:scale-105"
                         sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw"
                         unoptimized
                       />

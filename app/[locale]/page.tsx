@@ -13,10 +13,10 @@ import type { HomeGalleryImage } from '@/src/lib/homeGalleryImages';
 const HOME_BRAND_COVER: Partial<Record<ProductBrand, string>> = {
   // ista slika kao kartica Clogs
   leon: '/categories/klompe.png',
-  // Damenclogs Model 1
-  divss: '/suppliers/divss/003-2-003/e282f4764f5c.jpg',
-  // Vera (siva, 3 slike)
-  on: '/suppliers/on/002-2-003/ffd92619ab59.jpg',
+  // Rekrut naslovna — cover za ceo DIVSS brend
+  divss: '/suppliers/divss/003-4-004/7995968f42c8.jpg',
+  // Mila naslovna — cover za ceo ON brend
+  on: '/suppliers/on/002-2-002/7cb0d9b3d0db.jpg',
   // Junior Star – pink, girls + bears
   fingo: '/suppliers/fingo/001-3-001/6eb2a0b7cc5c.jpg',
 };
@@ -102,7 +102,7 @@ export default async function HomePage({
               {brandCards.map((b) => (
                 <Link
                   key={b.id}
-                  href={b.id === 'on' ? `/${locale}/brands/on` : `/${locale}/shop?brand=${b.id}`}
+                  href={`/${locale}/shop?brand=${b.id}`}
                   className="group flex flex-col overflow-hidden rounded-3xl bg-white shadow-lg ring-1 ring-neutral-200/80 transition hover:shadow-2xl hover:ring-red-200"
                 >
                   <div className="relative aspect-[4/3] bg-neutral-100 sm:aspect-[5/4]">

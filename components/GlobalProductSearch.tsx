@@ -167,7 +167,7 @@ export default function GlobalProductSearch() {
                   <img
                     src={hit.image}
                     alt=""
-                    className="h-full w-full object-cover"
+                    className="h-full w-full object-contain object-center"
                     loading="lazy"
                     decoding="async"
                     draggable={false}
